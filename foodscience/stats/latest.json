@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28T17:59Z",
+ "updated": "2026-11-29T08:22Z",
  "channel": {
-  "viewCount": 2317,
+  "viewCount": 2330,
   "subscriberCount": 35,
-  "videoCount": 31
+  "videoCount": 32
  },
  "videos": [
   {
@@ -16,7 +16,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "hours_live": 3.6,
+   "hours_live": 18.0,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -30,7 +30,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "hours_live": 5.5,
+   "hours_live": 19.8,
    "views_per_hour": 0.0
   },
   {
@@ -43,8 +43,8 @@
    "views": 6,
    "likes": 1,
    "comments": 0,
-   "hours_live": 26.6,
-   "views_per_hour": 0.2,
+   "hours_live": 41.0,
+   "views_per_hour": 0.1,
    "source": "other"
   },
   {
@@ -54,11 +54,11 @@
    "published": "2026-11-27T12:29:04Z",
    "duration": "PT44S",
    "category_id": "26",
-   "views": 14,
+   "views": 15,
    "likes": 2,
    "comments": 0,
-   "hours_live": 29.5,
-   "views_per_hour": 0.5
+   "hours_live": 43.9,
+   "views_per_hour": 0.3
   },
   {
    "id": "urhB-hmouzw",
@@ -70,7 +70,7 @@
    "views": 6,
    "likes": 2,
    "comments": 0,
-   "hours_live": 53.6,
+   "hours_live": 68.0,
    "views_per_hour": 0.1
   },
   {
@@ -80,11 +80,11 @@
    "published": "2026-11-25T12:37:58Z",
    "duration": "PT50S",
    "category_id": "26",
-   "views": 77,
+   "views": 78,
    "likes": 1,
    "comments": 0,
-   "hours_live": 77.4,
-   "views_per_hour": 1.0
+   "hours_live": 91.7,
+   "views_per_hour": 0.9
   },
   {
    "id": "VguwaVmKX7k",
@@ -96,8 +96,8 @@
    "views": 66,
    "likes": 1,
    "comments": 0,
-   "hours_live": 101.5,
-   "views_per_hour": 0.7
+   "hours_live": 115.9,
+   "views_per_hour": 0.6
   },
   {
    "id": "h3WrOuZZvtk",
@@ -109,7 +109,7 @@
    "views": 7,
    "likes": 3,
    "comments": 0,
-   "hours_live": 122.2,
+   "hours_live": 136.6,
    "views_per_hour": 0.1,
    "date": "2026-11-23",
    "topic": "why water doesn't stop chilli burn",
@@ -125,7 +125,7 @@
    "views": 75,
    "likes": 1,
    "comments": 0,
-   "hours_live": 148.5,
+   "hours_live": 162.9,
    "views_per_hour": 0.5,
    "source": "other"
   },
@@ -139,7 +139,7 @@
    "views": 13,
    "likes": 1,
    "comments": 1,
-   "hours_live": 172.5,
+   "hours_live": 186.9,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -153,7 +153,7 @@
    "views": 9,
    "likes": 2,
    "comments": 0,
-   "hours_live": 191.6,
+   "hours_live": 206.0,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -167,7 +167,7 @@
    "views": 14,
    "likes": 2,
    "comments": 1,
-   "hours_live": 196.7,
+   "hours_live": 211.1,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -181,7 +181,7 @@
    "views": 4,
    "likes": 2,
    "comments": 1,
-   "hours_live": 220.3,
+   "hours_live": 234.7,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -195,7 +195,7 @@
    "views": 17,
    "likes": 2,
    "comments": 1,
-   "hours_live": 244.6,
+   "hours_live": 259.0,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -209,7 +209,7 @@
    "views": 16,
    "likes": 2,
    "comments": 0,
-   "hours_live": 268.5,
+   "hours_live": 282.9,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -223,7 +223,7 @@
    "views": 8,
    "likes": 2,
    "comments": 0,
-   "hours_live": 286.3,
+   "hours_live": 300.7,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -237,7 +237,7 @@
    "views": 20,
    "likes": 2,
    "comments": 0,
-   "hours_live": 287.6,
+   "hours_live": 302.0,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -251,7 +251,7 @@
    "views": 11,
    "likes": 2,
    "comments": 0,
-   "hours_live": 319.0,
+   "hours_live": 333.4,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -265,7 +265,7 @@
    "views": 20,
    "likes": 5,
    "comments": 2,
-   "hours_live": 7784.1,
+   "hours_live": 7798.5,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -279,7 +279,7 @@
    "views": 28,
    "likes": 5,
    "comments": 2,
-   "hours_live": 8832.2,
+   "hours_live": 8846.6,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -293,7 +293,7 @@
    "views": 24,
    "likes": 5,
    "comments": 1,
-   "hours_live": 8864.7,
+   "hours_live": 8879.1,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -307,7 +307,7 @@
    "views": 50,
    "likes": 4,
    "comments": 1,
-   "hours_live": 11503.7,
+   "hours_live": 11518.1,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -321,7 +321,7 @@
    "views": 355,
    "likes": 8,
    "comments": 0,
-   "hours_live": 11671.2,
+   "hours_live": 11685.5,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -335,7 +335,7 @@
    "views": 32,
    "likes": 3,
    "comments": 1,
-   "hours_live": 11671.8,
+   "hours_live": 11686.2,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -349,7 +349,7 @@
    "views": 248,
    "likes": 6,
    "comments": 1,
-   "hours_live": 11740.4,
+   "hours_live": 11754.8,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -363,7 +363,7 @@
    "views": 62,
    "likes": 3,
    "comments": 0,
-   "hours_live": 11758.3,
+   "hours_live": 11772.7,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -377,7 +377,7 @@
    "views": 931,
    "likes": 21,
    "comments": 0,
-   "hours_live": 11758.7,
+   "hours_live": 11773.1,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -391,7 +391,7 @@
    "views": 29,
    "likes": 4,
    "comments": 2,
-   "hours_live": 11791.4,
+   "hours_live": 11805.8,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -405,7 +405,7 @@
    "views": 23,
    "likes": 5,
    "comments": 1,
-   "hours_live": 11792.0,
+   "hours_live": 11806.4,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -419,7 +419,7 @@
    "views": 90,
    "likes": 4,
    "comments": 1,
-   "hours_live": 13466.0,
+   "hours_live": 13480.4,
    "views_per_hour": 0.0,
    "source": "other"
   }
