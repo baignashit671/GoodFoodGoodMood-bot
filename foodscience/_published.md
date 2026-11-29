@@ -9,3 +9,4 @@ One line per published Short: date | topic | style | title | YouTube link. Writt
 - 2026-11-28 | Pav Bhaji recipe | didi-recipe-3d | Pav Bhaji Recipe | Mumbai Jaisi Makkhan Wali #shorts | https://www.youtube.com/watch?v=ao_tOj9U6qk
 - 2026-11-28 | Rajma Chawal recipe | desi-toon | Rajma Chawal Recipe | Sardi Ka Comfort Food #shorts | https://www.youtube.com/watch?v=TD-L2BxnCbg
 - 2026-11-29 | Vada Pav recipe | didi-recipe-3d | Vada Pav Recipe | Mumbai Jaisa Ghar Par #shorts | https://www.youtube.com/watch?v=MHdPANX4u6Y
+- 2026-11-29 | Pani Puri recipe | desi-toon | Pani Puri Recipe | Ghar Par Chatpata Golgappa #shorts | https://www.youtube.com/watch?v=qGblWp4Hgjg
