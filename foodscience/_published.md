@@ -11,3 +11,4 @@ One line per published Short: date | topic | style | title | YouTube link. Writt
 - 2026-11-29 | Vada Pav recipe | didi-recipe-3d | Vada Pav Recipe | Mumbai Jaisa Ghar Par #shorts | https://www.youtube.com/watch?v=MHdPANX4u6Y
 - 2026-11-29 | Pani Puri recipe | desi-toon | Pani Puri Recipe | Ghar Par Chatpata Golgappa #shorts | https://www.youtube.com/watch?v=qGblWp4Hgjg
 - 2026-11-30 | Aloo Tikki recipe | didi-recipe-3d | Aloo Tikki Recipe | Bahar Crispy Andar Soft #shorts | https://www.youtube.com/watch?v=xNxomMAajb0
+- 2026-11-30 | Bhel Puri recipe | desi-toon | Bhel Puri Recipe | 5 Minute Chatpata Nashta #shorts | https://www.youtube.com/watch?v=SEglNmtqqxY
