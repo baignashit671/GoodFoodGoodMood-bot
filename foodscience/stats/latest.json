@@ -1,11 +1,66 @@
 {
- "updated": "2026-11-30T09:32Z",
+ "updated": "2026-11-30T23:10Z",
  "channel": {
-  "viewCount": 2370,
-  "subscriberCount": 35,
-  "videoCount": 34
+  "viewCount": 2424,
+  "subscriberCount": 37,
+  "videoCount": 38
  },
  "videos": [
+  {
+   "id": "ftaLJgJc0Gc",
+   "url": "https://www.youtube.com/watch?v=ftaLJgJc0Gc",
+   "title": "Instant Sponge Dosa\ud83d\udc4c#shorts #viral #trending",
+   "published": "2026-11-30T17:28:11Z",
+   "duration": "PT19S",
+   "category_id": "26",
+   "views": 286,
+   "likes": 2,
+   "comments": 0,
+   "hours_live": 5.7,
+   "views_per_hour": 50.1,
+   "source": "other"
+  },
+  {
+   "id": "SEglNmtqqxY",
+   "url": "https://www.youtube.com/watch?v=SEglNmtqqxY",
+   "title": "Bhel Puri Recipe | 5 Minute Chatpata Nashta #shorts",
+   "published": "2026-11-30T14:24:49Z",
+   "duration": "PT48S",
+   "category_id": "26",
+   "views": 129,
+   "likes": 4,
+   "comments": 0,
+   "hours_live": 8.8,
+   "views_per_hour": 14.7,
+   "source": "other"
+  },
+  {
+   "id": "xNxomMAajb0",
+   "url": "https://www.youtube.com/watch?v=xNxomMAajb0",
+   "title": "Aloo Tikki Recipe | Bahar Crispy Andar Soft #shorts",
+   "published": "2026-11-30T12:23:30Z",
+   "duration": "PT50S",
+   "category_id": "26",
+   "views": 886,
+   "likes": 10,
+   "comments": 0,
+   "hours_live": 10.8,
+   "views_per_hour": 82.2
+  },
+  {
+   "id": "5erQ_SLdyQ8",
+   "url": "https://www.youtube.com/watch?v=5erQ_SLdyQ8",
+   "title": "Cheese Corn Dogs #shorts #viral #trending",
+   "published": "2026-11-30T11:14:28Z",
+   "duration": "PT50S",
+   "category_id": "26",
+   "views": 1256,
+   "likes": 13,
+   "comments": 0,
+   "hours_live": 11.9,
+   "views_per_hour": 105.2,
+   "source": "other"
+  },
   {
    "id": "qGblWp4Hgjg",
    "url": "https://www.youtube.com/watch?v=qGblWp4Hgjg",
@@ -13,11 +68,11 @@
    "published": "2026-11-29T14:23:49Z",
    "duration": "PT45S",
    "category_id": "26",
-   "views": 3,
-   "likes": 1,
+   "views": 447,
+   "likes": 6,
    "comments": 0,
-   "hours_live": 19.1,
-   "views_per_hour": 0.2,
+   "hours_live": 32.8,
+   "views_per_hour": 13.6,
    "source": "other"
   },
   {
@@ -27,11 +82,11 @@
    "published": "2026-11-29T12:51:24Z",
    "duration": "PT48S",
    "category_id": "26",
-   "views": 25,
+   "views": 55,
    "likes": 2,
    "comments": 0,
-   "hours_live": 20.7,
-   "views_per_hour": 1.2
+   "hours_live": 34.3,
+   "views_per_hour": 1.6
   },
   {
    "id": "TD-L2BxnCbg",
@@ -40,10 +95,10 @@
    "published": "2026-11-28T14:23:35Z",
    "duration": "PT49S",
    "category_id": "26",
-   "views": 5,
+   "views": 8,
    "likes": 2,
    "comments": 0,
-   "hours_live": 43.2,
+   "hours_live": 56.8,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -54,10 +109,10 @@
    "published": "2026-11-28T12:32:06Z",
    "duration": "PT50S",
    "category_id": "26",
-   "views": 3,
+   "views": 5,
    "likes": 1,
    "comments": 0,
-   "hours_live": 45.0,
+   "hours_live": 58.6,
    "views_per_hour": 0.1
   },
   {
@@ -67,10 +122,10 @@
    "published": "2026-11-27T15:22:08Z",
    "duration": "PT55S",
    "category_id": "26",
-   "views": 7,
+   "views": 8,
    "likes": 1,
    "comments": 0,
-   "hours_live": 66.2,
+   "hours_live": 79.8,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -81,10 +136,10 @@
    "published": "2026-11-27T12:29:04Z",
    "duration": "PT44S",
    "category_id": "26",
-   "views": 16,
+   "views": 18,
    "likes": 2,
    "comments": 0,
-   "hours_live": 69.1,
+   "hours_live": 82.7,
    "views_per_hour": 0.2
   },
   {
@@ -94,10 +149,10 @@
    "published": "2026-11-26T12:25:24Z",
    "duration": "PT51S",
    "category_id": "26",
-   "views": 7,
+   "views": 12,
    "likes": 2,
    "comments": 0,
-   "hours_live": 93.1,
+   "hours_live": 106.8,
    "views_per_hour": 0.1
   },
   {
@@ -110,8 +165,8 @@
    "views": 79,
    "likes": 1,
    "comments": 0,
-   "hours_live": 116.9,
-   "views_per_hour": 0.7
+   "hours_live": 130.5,
+   "views_per_hour": 0.6
   },
   {
    "id": "VguwaVmKX7k",
@@ -120,11 +175,11 @@
    "published": "2026-11-24T12:29:35Z",
    "duration": "PT49S",
    "category_id": "26",
-   "views": 67,
+   "views": 68,
    "likes": 1,
    "comments": 0,
-   "hours_live": 141.1,
-   "views_per_hour": 0.5
+   "hours_live": 154.7,
+   "views_per_hour": 0.4
   },
   {
    "id": "h3WrOuZZvtk",
@@ -136,7 +191,7 @@
    "views": 7,
    "likes": 3,
    "comments": 0,
-   "hours_live": 161.7,
+   "hours_live": 175.4,
    "views_per_hour": 0.0,
    "date": "2026-11-23",
    "topic": "why water doesn't stop chilli burn",
@@ -152,7 +207,7 @@
    "views": 77,
    "likes": 1,
    "comments": 0,
-   "hours_live": 188.0,
+   "hours_live": 201.7,
    "views_per_hour": 0.4,
    "source": "other"
   },
@@ -166,7 +221,7 @@
    "views": 13,
    "likes": 1,
    "comments": 1,
-   "hours_live": 212.0,
+   "hours_live": 225.7,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -180,7 +235,7 @@
    "views": 9,
    "likes": 2,
    "comments": 0,
-   "hours_live": 231.2,
+   "hours_live": 244.8,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -194,7 +249,7 @@
    "views": 14,
    "likes": 2,
    "comments": 1,
-   "hours_live": 236.2,
+   "hours_live": 249.8,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -208,7 +263,7 @@
    "views": 4,
    "likes": 2,
    "comments": 1,
-   "hours_live": 259.9,
+   "hours_live": 273.5,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -222,7 +277,7 @@
    "views": 17,
    "likes": 2,
    "comments": 1,
-   "hours_live": 284.2,
+   "hours_live": 297.8,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -236,8 +291,8 @@
    "views": 16,
    "likes": 2,
    "comments": 0,
-   "hours_live": 308.0,
-   "views_per_hour": 0.1,
+   "hours_live": 321.7,
+   "views_per_hour": 0.0,
    "source": "other"
   },
   {
@@ -247,10 +302,10 @@
    "published": "2026-11-16T19:39:52Z",
    "duration": "PT26S",
    "category_id": "26",
-   "views": 8,
+   "views": 9,
    "likes": 2,
    "comments": 0,
-   "hours_live": 325.9,
+   "hours_live": 339.5,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -264,7 +319,7 @@
    "views": 20,
    "likes": 2,
    "comments": 0,
-   "hours_live": 327.2,
+   "hours_live": 340.8,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -278,7 +333,7 @@
    "views": 11,
    "likes": 2,
    "comments": 0,
-   "hours_live": 358.6,
+   "hours_live": 372.2,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -292,7 +347,7 @@
    "views": 20,
    "likes": 5,
    "comments": 2,
-   "hours_live": 7823.6,
+   "hours_live": 7837.3,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -306,7 +361,7 @@
    "views": 28,
    "likes": 5,
    "comments": 2,
-   "hours_live": 8871.7,
+   "hours_live": 8885.3,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -320,7 +375,7 @@
    "views": 24,
    "likes": 5,
    "comments": 1,
-   "hours_live": 8904.3,
+   "hours_live": 8917.9,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -334,7 +389,7 @@
    "views": 50,
    "likes": 4,
    "comments": 1,
-   "hours_live": 11543.2,
+   "hours_live": 11556.9,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -348,7 +403,7 @@
    "views": 355,
    "likes": 8,
    "comments": 0,
-   "hours_live": 11710.7,
+   "hours_live": 11724.3,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -362,63 +417,7 @@
    "views": 32,
    "likes": 3,
    "comments": 1,
-   "hours_live": 11711.4,
-   "views_per_hour": 0.0,
-   "source": "other"
-  },
-  {
-   "id": "RiM-6aQ3KpI",
-   "url": "https://www.youtube.com/watch?v=RiM-6aQ3KpI",
-   "title": "Cheesiest Paneer Buns Recipe #cooking #shorts #viral #recipe",
-   "published": "2025-07-27T13:36:52Z",
-   "duration": "PT50S",
-   "category_id": "22",
-   "views": 248,
-   "likes": 6,
-   "comments": 1,
-   "hours_live": 11779.9,
-   "views_per_hour": 0.0,
-   "source": "other"
-  },
-  {
-   "id": "Dd7bEg_cv8Y",
-   "url": "https://www.youtube.com/watch?v=Dd7bEg_cv8Y",
-   "title": "10-Minute Rajma: The Ultimate Quick Curry! #shorts #reels",
-   "published": "2025-07-26T19:39:56Z",
-   "duration": "PT53S",
-   "category_id": "22",
-   "views": 62,
-   "likes": 3,
-   "comments": 0,
-   "hours_live": 11797.9,
-   "views_per_hour": 0.0,
-   "source": "other"
-  },
-  {
-   "id": "Esv_pes-Xf4",
-   "url": "https://www.youtube.com/watch?v=Esv_pes-Xf4",
-   "title": "I Made Spicy Korean Maggi Noodles #reels #shorts #cooking",
-   "published": "2025-07-26T19:17:59Z",
-   "duration": "PT26S",
-   "category_id": "22",
-   "views": 931,
-   "likes": 21,
-   "comments": 0,
-   "hours_live": 11798.2,
-   "views_per_hour": 0.1,
-   "source": "other"
-  },
-  {
-   "id": "w7Adg53xe7c",
-   "url": "https://www.youtube.com/watch?v=w7Adg53xe7c",
-   "title": "The Great Paneer Scam #ytshorts #cooking #viralvideo",
-   "published": "2025-07-25T10:36:12Z",
-   "duration": "PT57S",
-   "category_id": "22",
-   "views": 29,
-   "likes": 4,
-   "comments": 2,
-   "hours_live": 11830.9,
+   "hours_live": 11725.0,
    "views_per_hour": 0.0,
    "source": "other"
   }
