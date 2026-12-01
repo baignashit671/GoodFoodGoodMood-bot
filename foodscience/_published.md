@@ -13,3 +13,4 @@ One line per published Short: date | topic | style | title | YouTube link. Writt
 - 2026-11-30 | Aloo Tikki recipe | didi-recipe-3d | Aloo Tikki Recipe | Bahar Crispy Andar Soft #shorts | https://www.youtube.com/watch?v=xNxomMAajb0
 - 2026-11-30 | Bhel Puri recipe | desi-toon | Bhel Puri Recipe | 5 Minute Chatpata Nashta #shorts | https://www.youtube.com/watch?v=SEglNmtqqxY
 - 2026-12-01 | Sev Puri recipe | didi-recipe-3d | Sev Puri Recipe | Mumbai Jaisi Chatpati 5 Min #shorts | https://www.youtube.com/watch?v=GiaQ2b1QuyM
+- 2026-12-01 | Dahi Puri recipe | desi-toon | Dahi Puri Recipe | Thanda Meetha Chatpata #shorts | https://www.youtube.com/watch?v=BpSxrlVdEq8
