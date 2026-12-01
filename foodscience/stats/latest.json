@@ -1,11 +1,38 @@
 {
- "updated": "2026-11-30T23:10Z",
+ "updated": "2026-12-01T17:05Z",
  "channel": {
-  "viewCount": 2424,
-  "subscriberCount": 37,
-  "videoCount": 38
+  "viewCount": 5419,
+  "subscriberCount": 39,
+  "videoCount": 40
  },
  "videos": [
+  {
+   "id": "BpSxrlVdEq8",
+   "url": "https://www.youtube.com/watch?v=BpSxrlVdEq8",
+   "title": "Dahi Puri Recipe | Thanda Meetha Chatpata #shorts",
+   "published": "2026-12-01T14:25:20Z",
+   "duration": "PT42S",
+   "category_id": "26",
+   "views": 56,
+   "likes": 2,
+   "comments": 0,
+   "hours_live": 2.7,
+   "views_per_hour": 21.0,
+   "source": "other"
+  },
+  {
+   "id": "GiaQ2b1QuyM",
+   "url": "https://www.youtube.com/watch?v=GiaQ2b1QuyM",
+   "title": "Sev Puri Recipe | Mumbai Jaisi Chatpati 5 Min #shorts",
+   "published": "2026-12-01T12:50:01Z",
+   "duration": "PT47S",
+   "category_id": "26",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "hours_live": 4.3,
+   "views_per_hour": 0.0
+  },
   {
    "id": "ftaLJgJc0Gc",
    "url": "https://www.youtube.com/watch?v=ftaLJgJc0Gc",
@@ -13,11 +40,11 @@
    "published": "2026-11-30T17:28:11Z",
    "duration": "PT19S",
    "category_id": "26",
-   "views": 286,
-   "likes": 2,
+   "views": 868,
+   "likes": 17,
    "comments": 0,
-   "hours_live": 5.7,
-   "views_per_hour": 50.1,
+   "hours_live": 23.6,
+   "views_per_hour": 36.7,
    "source": "other"
   },
   {
@@ -27,11 +54,11 @@
    "published": "2026-11-30T14:24:49Z",
    "duration": "PT48S",
    "category_id": "26",
-   "views": 129,
+   "views": 200,
    "likes": 4,
    "comments": 0,
-   "hours_live": 8.8,
-   "views_per_hour": 14.7,
+   "hours_live": 26.7,
+   "views_per_hour": 7.5,
    "source": "other"
   },
   {
@@ -41,11 +68,11 @@
    "published": "2026-11-30T12:23:30Z",
    "duration": "PT50S",
    "category_id": "26",
-   "views": 886,
+   "views": 895,
    "likes": 10,
    "comments": 0,
-   "hours_live": 10.8,
-   "views_per_hour": 82.2
+   "hours_live": 28.7,
+   "views_per_hour": 31.2
   },
   {
    "id": "5erQ_SLdyQ8",
@@ -54,11 +81,11 @@
    "published": "2026-11-30T11:14:28Z",
    "duration": "PT50S",
    "category_id": "26",
-   "views": 1256,
+   "views": 1270,
    "likes": 13,
    "comments": 0,
-   "hours_live": 11.9,
-   "views_per_hour": 105.2,
+   "hours_live": 29.9,
+   "views_per_hour": 42.5,
    "source": "other"
   },
   {
@@ -68,11 +95,11 @@
    "published": "2026-11-29T14:23:49Z",
    "duration": "PT45S",
    "category_id": "26",
-   "views": 447,
-   "likes": 6,
+   "views": 468,
+   "likes": 7,
    "comments": 0,
-   "hours_live": 32.8,
-   "views_per_hour": 13.6,
+   "hours_live": 50.7,
+   "views_per_hour": 9.2,
    "source": "other"
   },
   {
@@ -82,11 +109,11 @@
    "published": "2026-11-29T12:51:24Z",
    "duration": "PT48S",
    "category_id": "26",
-   "views": 55,
+   "views": 63,
    "likes": 2,
    "comments": 0,
-   "hours_live": 34.3,
-   "views_per_hour": 1.6
+   "hours_live": 52.2,
+   "views_per_hour": 1.2
   },
   {
    "id": "TD-L2BxnCbg",
@@ -98,7 +125,7 @@
    "views": 8,
    "likes": 2,
    "comments": 0,
-   "hours_live": 56.8,
+   "hours_live": 74.7,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -112,7 +139,7 @@
    "views": 5,
    "likes": 1,
    "comments": 0,
-   "hours_live": 58.6,
+   "hours_live": 76.6,
    "views_per_hour": 0.1
   },
   {
@@ -125,7 +152,7 @@
    "views": 8,
    "likes": 1,
    "comments": 0,
-   "hours_live": 79.8,
+   "hours_live": 97.7,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -139,7 +166,7 @@
    "views": 18,
    "likes": 2,
    "comments": 0,
-   "hours_live": 82.7,
+   "hours_live": 100.6,
    "views_per_hour": 0.2
   },
   {
@@ -152,7 +179,7 @@
    "views": 12,
    "likes": 2,
    "comments": 0,
-   "hours_live": 106.8,
+   "hours_live": 124.7,
    "views_per_hour": 0.1
   },
   {
@@ -165,8 +192,8 @@
    "views": 79,
    "likes": 1,
    "comments": 0,
-   "hours_live": 130.5,
-   "views_per_hour": 0.6
+   "hours_live": 148.5,
+   "views_per_hour": 0.5
   },
   {
    "id": "VguwaVmKX7k",
@@ -178,7 +205,7 @@
    "views": 68,
    "likes": 1,
    "comments": 0,
-   "hours_live": 154.7,
+   "hours_live": 172.6,
    "views_per_hour": 0.4
   },
   {
@@ -191,7 +218,7 @@
    "views": 7,
    "likes": 3,
    "comments": 0,
-   "hours_live": 175.4,
+   "hours_live": 193.3,
    "views_per_hour": 0.0,
    "date": "2026-11-23",
    "topic": "why water doesn't stop chilli burn",
@@ -207,7 +234,7 @@
    "views": 77,
    "likes": 1,
    "comments": 0,
-   "hours_live": 201.7,
+   "hours_live": 219.6,
    "views_per_hour": 0.4,
    "source": "other"
   },
@@ -221,7 +248,7 @@
    "views": 13,
    "likes": 1,
    "comments": 1,
-   "hours_live": 225.7,
+   "hours_live": 243.6,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -235,7 +262,7 @@
    "views": 9,
    "likes": 2,
    "comments": 0,
-   "hours_live": 244.8,
+   "hours_live": 262.7,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -249,7 +276,7 @@
    "views": 14,
    "likes": 2,
    "comments": 1,
-   "hours_live": 249.8,
+   "hours_live": 267.8,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -263,7 +290,7 @@
    "views": 4,
    "likes": 2,
    "comments": 1,
-   "hours_live": 273.5,
+   "hours_live": 291.5,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -277,7 +304,7 @@
    "views": 17,
    "likes": 2,
    "comments": 1,
-   "hours_live": 297.8,
+   "hours_live": 315.7,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -291,7 +318,7 @@
    "views": 16,
    "likes": 2,
    "comments": 0,
-   "hours_live": 321.7,
+   "hours_live": 339.6,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -305,7 +332,7 @@
    "views": 9,
    "likes": 2,
    "comments": 0,
-   "hours_live": 339.5,
+   "hours_live": 357.4,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -319,7 +346,7 @@
    "views": 20,
    "likes": 2,
    "comments": 0,
-   "hours_live": 340.8,
+   "hours_live": 358.7,
    "views_per_hour": 0.1,
    "source": "other"
   },
@@ -333,7 +360,7 @@
    "views": 11,
    "likes": 2,
    "comments": 0,
-   "hours_live": 372.2,
+   "hours_live": 390.1,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -347,7 +374,7 @@
    "views": 20,
    "likes": 5,
    "comments": 2,
-   "hours_live": 7837.3,
+   "hours_live": 7855.2,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -361,7 +388,7 @@
    "views": 28,
    "likes": 5,
    "comments": 2,
-   "hours_live": 8885.3,
+   "hours_live": 8903.3,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -375,7 +402,7 @@
    "views": 24,
    "likes": 5,
    "comments": 1,
-   "hours_live": 8917.9,
+   "hours_live": 8935.8,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -389,35 +416,7 @@
    "views": 50,
    "likes": 4,
    "comments": 1,
-   "hours_live": 11556.9,
-   "views_per_hour": 0.0,
-   "source": "other"
-  },
-  {
-   "id": "yF33SPGNE6Y",
-   "url": "https://www.youtube.com/watch?v=yF33SPGNE6Y",
-   "title": "Cheesiest Dessert (kunafa) recipe #shortvideo #cooking #shorts",
-   "published": "2025-07-30T10:49:54Z",
-   "duration": "PT50S",
-   "category_id": "22",
-   "views": 355,
-   "likes": 8,
-   "comments": 0,
-   "hours_live": 11724.3,
-   "views_per_hour": 0.0,
-   "source": "other"
-  },
-  {
-   "id": "1MSKIown9N8",
-   "url": "https://www.youtube.com/watch?v=1MSKIown9N8",
-   "title": "I Tried The Bread Pudding That Broke The Internet #shorts #cooking #dessert",
-   "published": "2025-07-30T10:10:57Z",
-   "duration": "PT36S",
-   "category_id": "22",
-   "views": 32,
-   "likes": 3,
-   "comments": 1,
-   "hours_live": 11725.0,
+   "hours_live": 11574.8,
    "views_per_hour": 0.0,
    "source": "other"
   }
