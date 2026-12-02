@@ -3,7 +3,7 @@
  "voice": "hi-IN-SwaraNeural",
  "rate": "+8%",
  "music": "desi-lofi",
- "seed": 120227,
+ "seed": 120228,
  "character": "a cheerful young Indian Muslim woman with a round friendly face, big brown eyes lined with kohl, soft smile, wearing a pastel pink hijab fully covering all of her hair, ears and neck (no hair visible), a modest long-sleeved mint-green salwar kameez with gold embroidery and a matching dupatta, a few thin gold bangles",
  "scenes": [
   {
@@ -75,7 +75,7 @@
   {
    "say": "मीडियम आँच पर पाँच मिनट, सुनहरा होने तक।",
    "caps": "Medium aanch *PAR | paanch *MINUTE, | *SUNEHRA hone tak.",
-   "image": "close-up of rough clumpy onion pakodas frying golden-brown in bubbling oil in a black iron kadai",
+   "image": "close-up of round crispy golden-brown onion pakoda fritters with onion strands sticking out, frying in bubbling oil in a black iron kadai",
    "banner": "5 MINUTE",
    "step": "7",
    "move": "zoom_out"
@@ -83,7 +83,8 @@
   {
    "say": "हरी चटनी और चाय के साथ खाओ!",
    "caps": "Hari *CHUTNEY | aur *CHAI | ke saath *KHAO!",
-   "image": "close-up of a steel plate piled with rough clumpy golden-brown onion pakodas of tangled crispy onion strands, small bowl of green chutney, glass of chai",
+   "image": "the woman offering a steel plate of crispy golden-brown onion pakoda fritters with a small bowl of green chutney, medium shot, cosy Indian home kitchen",
+   "didi": true,
    "banner": "KANDA BHAJI",
    "move": "pan_left"
   },
