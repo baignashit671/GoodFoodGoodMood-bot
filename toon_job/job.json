@@ -1,0 +1,123 @@
+{
+ "slug": "kanda-bhaji",
+ "voice": "hi-IN-SwaraNeural",
+ "rate": "+8%",
+ "music": "desi-lofi",
+ "seed": 120226,
+ "character": "a cheerful young Indian Muslim woman with a round friendly face, big brown eyes lined with kohl, soft smile, wearing a pastel pink hijab fully covering all of her hair, ears and neck (no hair visible), a modest long-sleeved mint-green salwar kameez with gold embroidery and a matching dupatta, a few thin gold bangles",
+ "scenes": [
+  {
+   "say": "ठंड की शाम, चाय और कुरकुरे कांदा भजी!",
+   "caps": "Thand ki *SHAAM, | *CHAI aur | *KURKURE kanda | *BHAJI!",
+   "image": "the woman smiling and holding a steel plate of golden crispy onion bhajis with a glass of masala chai, medium shot, cosy Indian home kitchen",
+   "didi": true,
+   "banner": "KANDA BHAJI",
+   "move": "zoom_in"
+  },
+  {
+   "say": "बस प्याज़, बेसन, चावल का आटा और मसाले।",
+   "caps": "Bas *PYAAZ, | *BESAN, | chawal ka *AATA | aur *MASALE.",
+   "image": "top-down flat lay on a wooden counter: two red onions, steel bowls of yellow gram flour, white rice flour, red chilli powder, turmeric, carom seeds, green chillies, coriander",
+   "banner": "BHAJI KA SAAMAN",
+   "move": "pan_down"
+  },
+  {
+   "say": "दो प्याज़ लंबे पतले काटो।",
+   "caps": "Do *PYAAZ | lambe patle *KAATO.",
+   "image": "the woman slicing a red onion into thin long slices on a wooden chopping board, medium shot, cosy Indian home kitchen",
+   "didi": true,
+   "banner": "2 PYAAZ",
+   "step": "1",
+   "move": "zoom_in"
+  },
+  {
+   "say": "आधा चम्मच नमक मलो, दस मिनट रखो।",
+   "caps": "Aadha chammach *NAMAK | *MALO, | das minute *RAKHO.",
+   "image": "close-up of thin sliced red onions sprinkled with salt in a large steel bowl on a kitchen counter",
+   "banner": "10 MINUTE",
+   "step": "2",
+   "move": "pan_left"
+  },
+  {
+   "say": "अब एक कप बेसन, दो चम्मच चावल का आटा।",
+   "caps": "Ab ek *CUP | *BESAN, | do *CHAMMACH | chawal ka *AATA.",
+   "image": "yellow gram flour pouring from a steel cup onto sliced onions in a large steel bowl, top-down view",
+   "banner": "1 CUP BESAN",
+   "step": "3",
+   "move": "zoom_out"
+  },
+  {
+   "say": "अजवाइन, हल्दी, लाल मिर्च, हरी मिर्च और धनिया।",
+   "caps": "*AJWAIN, | haldi, lal *MIRCH, | hari *MIRCH | aur *DHANIYA.",
+   "image": "top-down close-up of a steel bowl of sliced onions and yellow gram flour topped with red chilli powder, turmeric, carom seeds, chopped green chillies and coriander leaves",
+   "banner": "MASALE",
+   "step": "4",
+   "move": "pan_right"
+  },
+  {
+   "say": "पानी बस थोड़ा सा, गाढ़ा घोल बनाओ।",
+   "caps": "*PAANI bas | thoda *SA, | gaadha ghol *BANAO.",
+   "image": "the woman mixing onion slices into thick yellow besan batter with a spoon in a big steel bowl, medium shot, cosy Indian home kitchen",
+   "didi": true,
+   "banner": "2 TBSP PAANI",
+   "step": "5",
+   "move": "zoom_in"
+  },
+  {
+   "say": "गरम तेल में छोटे गुच्छे डालो।",
+   "caps": "Garam *TEL mein | chhote *GUCHHE | *DAALO.",
+   "image": "the woman dropping small clumps of onion batter into hot bubbling oil in a black iron kadai on a gas stove, medium shot",
+   "didi": true,
+   "banner": "GARAM TEL",
+   "step": "6",
+   "move": "pan_up"
+  },
+  {
+   "say": "मीडियम आँच पर पाँच मिनट, सुनहरा होने तक।",
+   "caps": "Medium aanch *PAR | paanch *MINUTE, | *SUNEHRA hone tak.",
+   "image": "close-up of onion bhajis frying golden-brown and crispy in bubbling oil in a black iron kadai, steel slotted spoon",
+   "banner": "5 MINUTE",
+   "step": "7",
+   "move": "zoom_out"
+  },
+  {
+   "say": "हरी चटनी और चाय के साथ खाओ!",
+   "caps": "Hari *CHUTNEY | aur *CHAI | ke saath *KHAO!",
+   "image": "close-up of a steel plate piled with golden crispy onion bhajis, a small bowl of green chutney and a glass of masala chai on a wooden table",
+   "banner": "KANDA BHAJI",
+   "move": "pan_left"
+  },
+  {
+   "say": "ऐसी रेसिपीज़ के लिए सब्सक्राइब करो!",
+   "caps": "*AISI recipes | ke *LIYE | *SUBSCRIBE karo!",
+   "image": "the woman happily biting a crispy onion bhaji by a window at dusk, a glass of chai in her other hand, medium shot",
+   "didi": true,
+   "banner": "KANDA BHAJI",
+   "move": "zoom_out"
+  }
+ ],
+ "metadata": {
+  "title": "Kanda Bhaji Recipe | Chai Ke Saath Kurkure #shorts",
+  "description": "Kanda bhaji recipe - thand ki shaam, chai aur kurkure pyaaz ke bhajiye!\n\nIngredients (2-3 log):\n- Pyaaz 2 (lambe patle kate)\n- Besan 1 cup\n- Chawal ka aata 2 tbsp\n- Namak 1/2 tsp\n- Ajwain 1/2 tsp\n- Haldi 1/4 tsp\n- Lal mirch 1/2 tsp\n- Hari mirch 1-2, dhaniya\n- Paani 1-2 tbsp\n- Tel talne ke liye\n\nMethod:\n1. Pyaaz patle kaato\n2. Namak malkar 10 minute rakho\n3. Besan aur chawal ka aata milao\n4. Ajwain, haldi, lal mirch, hari mirch, dhaniya daalo\n5. Bas thoda paani daalkar gaadha ghol banao\n6. Garam tel mein chhote guchhe daalo\n7. Medium aanch par 4-5 minute sunehra hone tak talo\n8. Hari chutney aur chai ke saath pariso\n\nRoz ek nayi recipe ke liye Subscribe karein!\n\n#shorts #recipe #indianfood #kandabhaji #onionpakoda",
+  "tags": [
+   "kanda bhaji",
+   "kanda bhaji recipe",
+   "onion bhaji",
+   "onion pakoda",
+   "pyaaz ke pakode",
+   "kanda bhajiya",
+   "crispy pakoda recipe",
+   "chai snacks",
+   "winter snacks",
+   "maharashtrian recipe",
+   "easy indian recipe",
+   "pakoda kaise banaye"
+  ],
+  "category_id": "26",
+  "privacy": "public",
+  "language": "hi",
+  "topic": "Kanda Bhaji recipe",
+  "style": "desi-toon",
+  "music": "desi-lofi"
+ }
+}
