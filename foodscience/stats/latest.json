@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T01:48Z",
+ "updated": "2026-12-04T18:47Z",
  "channel": {
-  "viewCount": 0,
-  "subscriberCount": 3,
+  "viewCount": 1296,
+  "subscriberCount": 2,
   "videoCount": 1
  },
  "videos": [
@@ -13,11 +13,11 @@
    "published": "2026-12-03T21:38:34Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 664,
-   "likes": 17,
+   "views": 1459,
+   "likes": 16,
    "comments": 0,
-   "hours_live": 4.2,
-   "views_per_hour": 159.5,
+   "hours_live": 21.2,
+   "views_per_hour": 69.0,
    "source": "other"
   }
  ]
