@@ -1,11 +1,25 @@
 {
- "updated": "2026-12-04T18:47Z",
+ "updated": "2026-12-05T08:51Z",
  "channel": {
-  "viewCount": 1296,
-  "subscriberCount": 2,
-  "videoCount": 1
+  "viewCount": 1916,
+  "subscriberCount": 3,
+  "videoCount": 2
  },
  "videos": [
+  {
+   "id": "jQZab9XzE4k",
+   "url": "https://www.youtube.com/watch?v=jQZab9XzE4k",
+   "title": "Can You Burp in Space? There's a Trick #shorts",
+   "published": "2026-12-04T21:39:03Z",
+   "duration": "PT28S",
+   "category_id": "28",
+   "views": 1335,
+   "likes": 13,
+   "comments": 0,
+   "hours_live": 11.2,
+   "views_per_hour": 119.2,
+   "source": "other"
+  },
   {
    "id": "ftoJ2njgidM",
    "url": "https://www.youtube.com/watch?v=ftoJ2njgidM",
@@ -13,11 +27,11 @@
    "published": "2026-12-03T21:38:34Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 1459,
-   "likes": 16,
+   "views": 2553,
+   "likes": 18,
    "comments": 0,
-   "hours_live": 21.2,
-   "views_per_hour": 69.0,
+   "hours_live": 35.2,
+   "views_per_hour": 72.5,
    "source": "other"
   }
  ]
