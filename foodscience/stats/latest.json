@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T08:36Z",
+ "updated": "2026-12-06T18:35Z",
  "channel": {
-  "viewCount": 4391,
-  "subscriberCount": 4,
+  "viewCount": 5626,
+  "subscriberCount": 5,
   "videoCount": 3
  },
  "videos": [
@@ -13,11 +13,11 @@
    "published": "2026-12-05T21:31:49Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1027,
-   "likes": 21,
+   "views": 1126,
+   "likes": 24,
    "comments": 0,
-   "hours_live": 11.1,
-   "views_per_hour": 92.6,
+   "hours_live": 21.1,
+   "views_per_hour": 53.5,
    "source": "other"
   },
   {
@@ -27,11 +27,11 @@
    "published": "2026-12-04T21:39:03Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 1362,
+   "views": 1364,
    "likes": 15,
    "comments": 0,
-   "hours_live": 35.0,
-   "views_per_hour": 39.0,
+   "hours_live": 44.9,
+   "views_per_hour": 30.4,
    "source": "other"
   },
   {
@@ -41,11 +41,11 @@
    "published": "2026-12-03T21:38:34Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 3119,
+   "views": 3251,
    "likes": 22,
    "comments": 0,
-   "hours_live": 59.0,
-   "views_per_hour": 52.9,
+   "hours_live": 68.9,
+   "views_per_hour": 47.2,
    "source": "other"
   }
  ]
