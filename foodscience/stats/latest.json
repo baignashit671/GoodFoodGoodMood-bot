@@ -1,11 +1,25 @@
 {
- "updated": "2026-12-07T09:32Z",
+ "updated": "2026-12-07T23:38Z",
  "channel": {
-  "viewCount": 5810,
-  "subscriberCount": 5,
-  "videoCount": 4
+  "viewCount": 7003,
+  "subscriberCount": 8,
+  "videoCount": 5
  },
  "videos": [
+  {
+   "id": "IhXQjJehPpI",
+   "url": "https://www.youtube.com/watch?v=IhXQjJehPpI",
+   "title": "What If You Fell Into Jupiter? NASA Tried It #shorts",
+   "published": "2026-12-07T21:30:45Z",
+   "duration": "PT30S",
+   "category_id": "28",
+   "views": 457,
+   "likes": 21,
+   "comments": 5,
+   "hours_live": 2.1,
+   "views_per_hour": 214.0,
+   "source": "other"
+  },
   {
    "id": "YT3XhYSKK2Q",
    "url": "https://www.youtube.com/watch?v=YT3XhYSKK2Q",
@@ -13,11 +27,11 @@
    "published": "2026-12-06T21:35:18Z",
    "duration": "PT26S",
    "category_id": "28",
-   "views": 1135,
-   "likes": 9,
+   "views": 1161,
+   "likes": 11,
    "comments": 0,
-   "hours_live": 11.9,
-   "views_per_hour": 95.0,
+   "hours_live": 26.1,
+   "views_per_hour": 44.6,
    "source": "other"
   },
   {
@@ -27,11 +41,11 @@
    "published": "2026-12-05T21:31:49Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1145,
-   "likes": 25,
+   "views": 1155,
+   "likes": 26,
    "comments": 0,
-   "hours_live": 36.0,
-   "views_per_hour": 31.8,
+   "hours_live": 50.1,
+   "views_per_hour": 23.0,
    "source": "other"
   },
   {
@@ -41,11 +55,11 @@
    "published": "2026-12-04T21:39:03Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 1369,
-   "likes": 15,
+   "views": 1372,
+   "likes": 16,
    "comments": 0,
-   "hours_live": 59.9,
-   "views_per_hour": 22.9,
+   "hours_live": 74.0,
+   "views_per_hour": 18.5,
    "source": "other"
   },
   {
@@ -55,11 +69,11 @@
    "published": "2026-12-03T21:38:34Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 3328,
-   "likes": 22,
+   "views": 3368,
+   "likes": 23,
    "comments": 0,
-   "hours_live": 83.9,
-   "views_per_hour": 39.7,
+   "hours_live": 98.0,
+   "views_per_hour": 34.4,
    "source": "other"
   }
  ]
