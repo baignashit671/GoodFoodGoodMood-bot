@@ -1,11 +1,25 @@
 {
- "updated": "2026-12-08T11:42Z",
+ "updated": "2026-12-09T12:24Z",
  "channel": {
-  "viewCount": 7057,
-  "subscriberCount": 7,
-  "videoCount": 5
+  "viewCount": 9043,
+  "subscriberCount": 8,
+  "videoCount": 6
  },
  "videos": [
+  {
+   "id": "gDImZH2lhvs",
+   "url": "https://www.youtube.com/watch?v=gDImZH2lhvs",
+   "title": "Struck by Lightning 7 Times and Lived. How? #shorts",
+   "published": "2026-12-08T21:31:14Z",
+   "duration": "PT28S",
+   "category_id": "28",
+   "views": 1293,
+   "likes": 21,
+   "comments": 1,
+   "hours_live": 14.9,
+   "views_per_hour": 86.8,
+   "source": "other"
+  },
   {
    "id": "IhXQjJehPpI",
    "url": "https://www.youtube.com/watch?v=IhXQjJehPpI",
@@ -13,11 +27,11 @@
    "published": "2026-12-07T21:30:45Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1378,
-   "likes": 26,
-   "comments": 5,
-   "hours_live": 14.2,
-   "views_per_hour": 97.1,
+   "views": 1829,
+   "likes": 28,
+   "comments": 6,
+   "hours_live": 38.9,
+   "views_per_hour": 47.0,
    "source": "other"
   },
   {
@@ -27,11 +41,11 @@
    "published": "2026-12-06T21:35:18Z",
    "duration": "PT26S",
    "category_id": "28",
-   "views": 1440,
+   "views": 1449,
    "likes": 12,
    "comments": 0,
-   "hours_live": 38.1,
-   "views_per_hour": 37.8,
+   "hours_live": 62.8,
+   "views_per_hour": 23.1,
    "source": "other"
   },
   {
@@ -41,11 +55,11 @@
    "published": "2026-12-05T21:31:49Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1156,
+   "views": 1159,
    "likes": 26,
    "comments": 0,
-   "hours_live": 62.2,
-   "views_per_hour": 18.6,
+   "hours_live": 86.9,
+   "views_per_hour": 13.3,
    "source": "other"
   },
   {
@@ -58,8 +72,8 @@
    "views": 1373,
    "likes": 16,
    "comments": 0,
-   "hours_live": 86.1,
-   "views_per_hour": 16.0,
+   "hours_live": 110.8,
+   "views_per_hour": 12.4,
    "source": "other"
   },
   {
@@ -69,11 +83,11 @@
    "published": "2026-12-03T21:38:34Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 3371,
+   "views": 3373,
    "likes": 23,
    "comments": 0,
-   "hours_live": 110.1,
-   "views_per_hour": 30.6,
+   "hours_live": 134.8,
+   "views_per_hour": 25.0,
    "source": "other"
   }
  ]
