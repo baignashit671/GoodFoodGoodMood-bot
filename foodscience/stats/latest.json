@@ -1,11 +1,53 @@
 {
- "updated": "2026-12-12T15:25Z",
+ "updated": "2026-12-13T14:13Z",
  "channel": {
-  "viewCount": 15403,
-  "subscriberCount": 15,
-  "videoCount": 16
+  "viewCount": 21038,
+  "subscriberCount": 17,
+  "videoCount": 19
  },
  "videos": [
+  {
+   "id": "i3bNUmk1k2Y",
+   "url": "https://www.youtube.com/watch?v=i3bNUmk1k2Y",
+   "title": "What Happens If You Tilt Back a Nosebleed? #shorts",
+   "published": "2026-12-13T13:14:45Z",
+   "duration": "PT38S",
+   "category_id": "28",
+   "views": 551,
+   "likes": 15,
+   "comments": 0,
+   "hours_live": 1,
+   "views_per_hour": 551.0,
+   "source": "other"
+  },
+  {
+   "id": "wT1tBEsLF60",
+   "url": "https://www.youtube.com/watch?v=wT1tBEsLF60",
+   "title": "What If You Get Lost in a Whiteout Blizzard? The 35 MPH #shorts",
+   "published": "2026-12-13T06:42:45Z",
+   "duration": "PT32S",
+   "category_id": "28",
+   "views": 219,
+   "likes": 6,
+   "comments": 0,
+   "hours_live": 7.5,
+   "views_per_hour": 29.2,
+   "source": "other"
+  },
+  {
+   "id": "m_fr5gA5Z-Y",
+   "url": "https://www.youtube.com/watch?v=m_fr5gA5Z-Y",
+   "title": "Why Is the Washington Monument Two Colors? #shorts",
+   "published": "2026-12-12T21:28:46Z",
+   "duration": "PT28S",
+   "category_id": "28",
+   "views": 1131,
+   "likes": 18,
+   "comments": 0,
+   "hours_live": 16.7,
+   "views_per_hour": 67.6,
+   "source": "other"
+  },
   {
    "id": "WkdRVQTenLI",
    "url": "https://www.youtube.com/watch?v=WkdRVQTenLI",
@@ -13,11 +55,11 @@
    "published": "2026-12-12T14:44:41Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 255,
-   "likes": 10,
+   "views": 1097,
+   "likes": 21,
    "comments": 0,
-   "hours_live": 1,
-   "views_per_hour": 255.0,
+   "hours_live": 23.5,
+   "views_per_hour": 46.7,
    "source": "other"
   },
   {
@@ -27,11 +69,11 @@
    "published": "2026-12-12T08:31:32Z",
    "duration": "PT41S",
    "category_id": "28",
-   "views": 931,
+   "views": 1101,
    "likes": 27,
    "comments": 2,
-   "hours_live": 6.9,
-   "views_per_hour": 134.9,
+   "hours_live": 29.7,
+   "views_per_hour": 37.1,
    "source": "other"
   },
   {
@@ -41,11 +83,11 @@
    "published": "2026-12-11T21:43:42Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 2783,
-   "likes": 29,
+   "views": 3078,
+   "likes": 30,
    "comments": 0,
-   "hours_live": 17.7,
-   "views_per_hour": 157.3,
+   "hours_live": 40.5,
+   "views_per_hour": 76.0,
    "source": "other"
   },
   {
@@ -55,11 +97,11 @@
    "published": "2026-12-11T15:02:30Z",
    "duration": "PT45S",
    "category_id": "28",
-   "views": 203,
-   "likes": 3,
+   "views": 238,
+   "likes": 5,
    "comments": 0,
-   "hours_live": 24.4,
-   "views_per_hour": 8.3,
+   "hours_live": 47.2,
+   "views_per_hour": 5.0,
    "source": "other"
   },
   {
@@ -69,11 +111,11 @@
    "published": "2026-12-11T08:17:43Z",
    "duration": "PT43S",
    "category_id": "28",
-   "views": 748,
-   "likes": 12,
+   "views": 795,
+   "likes": 14,
    "comments": 0,
-   "hours_live": 31.1,
-   "views_per_hour": 24.0,
+   "hours_live": 53.9,
+   "views_per_hour": 14.7,
    "source": "other"
   },
   {
@@ -83,11 +125,11 @@
    "published": "2026-12-10T21:28:58Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1148,
-   "likes": 20,
+   "views": 1159,
+   "likes": 21,
    "comments": 0,
-   "hours_live": 41.9,
-   "views_per_hour": 27.4,
+   "hours_live": 64.7,
+   "views_per_hour": 17.9,
    "source": "other"
   },
   {
@@ -97,11 +139,11 @@
    "published": "2026-12-10T14:22:36Z",
    "duration": "PT40S",
    "category_id": "28",
-   "views": 292,
-   "likes": 7,
+   "views": 308,
+   "likes": 8,
    "comments": 0,
-   "hours_live": 49.0,
-   "views_per_hour": 6.0,
+   "hours_live": 71.8,
+   "views_per_hour": 4.3,
    "source": "other"
   },
   {
@@ -111,11 +153,11 @@
    "published": "2026-12-10T10:52:29Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 1182,
+   "views": 1183,
    "likes": 22,
    "comments": 0,
-   "hours_live": 52.6,
-   "views_per_hour": 22.5,
+   "hours_live": 75.3,
+   "views_per_hour": 15.7,
    "source": "other"
   },
   {
@@ -125,11 +167,11 @@
    "published": "2026-12-10T06:31:25Z",
    "duration": "PT41S",
    "category_id": "28",
-   "views": 283,
+   "views": 284,
    "likes": 7,
    "comments": 0,
-   "hours_live": 56.9,
-   "views_per_hour": 5.0,
+   "hours_live": 79.7,
+   "views_per_hour": 3.6,
    "source": "other"
   },
   {
@@ -139,11 +181,11 @@
    "published": "2026-12-09T21:35:19Z",
    "duration": "PT27S",
    "category_id": "28",
-   "views": 1329,
+   "views": 1341,
    "likes": 22,
    "comments": 0,
-   "hours_live": 65.8,
-   "views_per_hour": 20.2,
+   "hours_live": 88.6,
+   "views_per_hour": 15.1,
    "source": "other"
   },
   {
@@ -153,11 +195,11 @@
    "published": "2026-12-08T21:31:14Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 1323,
+   "views": 1322,
    "likes": 22,
    "comments": 1,
-   "hours_live": 89.9,
-   "views_per_hour": 14.7,
+   "hours_live": 112.7,
+   "views_per_hour": 11.7,
    "source": "other"
   },
   {
@@ -170,8 +212,8 @@
    "views": 1924,
    "likes": 28,
    "comments": 6,
-   "hours_live": 113.9,
-   "views_per_hour": 16.9,
+   "hours_live": 136.7,
+   "views_per_hour": 14.1,
    "source": "other"
   },
   {
@@ -184,8 +226,8 @@
    "views": 1453,
    "likes": 12,
    "comments": 0,
-   "hours_live": 137.8,
-   "views_per_hour": 10.5,
+   "hours_live": 160.6,
+   "views_per_hour": 9.0,
    "source": "other"
   },
   {
@@ -198,8 +240,8 @@
    "views": 1164,
    "likes": 26,
    "comments": 0,
-   "hours_live": 161.9,
-   "views_per_hour": 7.2,
+   "hours_live": 184.7,
+   "views_per_hour": 6.3,
    "source": "other"
   },
   {
@@ -212,8 +254,8 @@
    "views": 1375,
    "likes": 16,
    "comments": 0,
-   "hours_live": 185.8,
-   "views_per_hour": 7.4,
+   "hours_live": 208.6,
+   "views_per_hour": 6.6,
    "source": "other"
   },
   {
@@ -223,11 +265,11 @@
    "published": "2026-12-03T21:38:34Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 3386,
+   "views": 3389,
    "likes": 23,
    "comments": 0,
-   "hours_live": 209.8,
-   "views_per_hour": 16.1,
+   "hours_live": 232.6,
+   "views_per_hour": 14.6,
    "source": "other"
   }
  ]
