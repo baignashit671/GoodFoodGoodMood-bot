@@ -1,11 +1,53 @@
 {
- "updated": "2026-12-13T14:13Z",
+ "updated": "2026-12-14T15:21Z",
  "channel": {
-  "viewCount": 21038,
-  "subscriberCount": 17,
-  "videoCount": 19
+  "viewCount": 23799,
+  "subscriberCount": 20,
+  "videoCount": 22
  },
  "videos": [
+  {
+   "id": "H3h4z7qI0Ck",
+   "url": "https://www.youtube.com/watch?v=H3h4z7qI0Ck",
+   "title": "Can You Eat Snow to Survive? Don't Do It #shorts",
+   "published": "2026-12-14T13:56:20Z",
+   "duration": "PT42S",
+   "category_id": "28",
+   "views": 181,
+   "likes": 2,
+   "comments": 0,
+   "hours_live": 1.4,
+   "views_per_hour": 127.8,
+   "source": "other"
+  },
+  {
+   "id": "QN1zbu_Sg_4",
+   "url": "https://www.youtube.com/watch?v=QN1zbu_Sg_4",
+   "title": "What If a Blue-Ringed Octopus Bit You? #shorts",
+   "published": "2026-12-14T06:49:59Z",
+   "duration": "PT38S",
+   "category_id": "28",
+   "views": 203,
+   "likes": 5,
+   "comments": 0,
+   "hours_live": 8.5,
+   "views_per_hour": 23.8,
+   "source": "other"
+  },
+  {
+   "id": "b8Xkd3mri-k",
+   "url": "https://www.youtube.com/watch?v=b8Xkd3mri-k",
+   "title": "Space Dust Is Falling on Your Roof Right Now #shorts",
+   "published": "2026-12-13T21:34:28Z",
+   "duration": "PT29S",
+   "category_id": "28",
+   "views": 1235,
+   "likes": 36,
+   "comments": 0,
+   "hours_live": 17.8,
+   "views_per_hour": 69.5,
+   "source": "other"
+  },
   {
    "id": "i3bNUmk1k2Y",
    "url": "https://www.youtube.com/watch?v=i3bNUmk1k2Y",
@@ -13,11 +55,11 @@
    "published": "2026-12-13T13:14:45Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 551,
-   "likes": 15,
-   "comments": 0,
-   "hours_live": 1,
-   "views_per_hour": 551.0,
+   "views": 1136,
+   "likes": 19,
+   "comments": 1,
+   "hours_live": 26.1,
+   "views_per_hour": 43.5,
    "source": "other"
   },
   {
@@ -27,11 +69,11 @@
    "published": "2026-12-13T06:42:45Z",
    "duration": "PT32S",
    "category_id": "28",
-   "views": 219,
-   "likes": 6,
+   "views": 288,
+   "likes": 7,
    "comments": 0,
-   "hours_live": 7.5,
-   "views_per_hour": 29.2,
+   "hours_live": 32.6,
+   "views_per_hour": 8.8,
    "source": "other"
   },
   {
@@ -41,11 +83,11 @@
    "published": "2026-12-12T21:28:46Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 1131,
-   "likes": 18,
+   "views": 1143,
+   "likes": 19,
    "comments": 0,
-   "hours_live": 16.7,
-   "views_per_hour": 67.6,
+   "hours_live": 41.9,
+   "views_per_hour": 27.3,
    "source": "other"
   },
   {
@@ -55,11 +97,11 @@
    "published": "2026-12-12T14:44:41Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 1097,
-   "likes": 21,
+   "views": 1115,
+   "likes": 22,
    "comments": 0,
-   "hours_live": 23.5,
-   "views_per_hour": 46.7,
+   "hours_live": 48.6,
+   "views_per_hour": 22.9,
    "source": "other"
   },
   {
@@ -69,11 +111,11 @@
    "published": "2026-12-12T08:31:32Z",
    "duration": "PT41S",
    "category_id": "28",
-   "views": 1101,
+   "views": 1108,
    "likes": 27,
    "comments": 2,
-   "hours_live": 29.7,
-   "views_per_hour": 37.1,
+   "hours_live": 54.8,
+   "views_per_hour": 20.2,
    "source": "other"
   },
   {
@@ -83,11 +125,11 @@
    "published": "2026-12-11T21:43:42Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 3078,
+   "views": 3112,
    "likes": 30,
    "comments": 0,
-   "hours_live": 40.5,
-   "views_per_hour": 76.0,
+   "hours_live": 65.6,
+   "views_per_hour": 47.4,
    "source": "other"
   },
   {
@@ -97,11 +139,11 @@
    "published": "2026-12-11T15:02:30Z",
    "duration": "PT45S",
    "category_id": "28",
-   "views": 238,
+   "views": 246,
    "likes": 5,
    "comments": 0,
-   "hours_live": 47.2,
-   "views_per_hour": 5.0,
+   "hours_live": 72.3,
+   "views_per_hour": 3.4,
    "source": "other"
   },
   {
@@ -111,11 +153,11 @@
    "published": "2026-12-11T08:17:43Z",
    "duration": "PT43S",
    "category_id": "28",
-   "views": 795,
+   "views": 798,
    "likes": 14,
    "comments": 0,
-   "hours_live": 53.9,
-   "views_per_hour": 14.7,
+   "hours_live": 79.1,
+   "views_per_hour": 10.1,
    "source": "other"
   },
   {
@@ -125,11 +167,11 @@
    "published": "2026-12-10T21:28:58Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1159,
+   "views": 1183,
    "likes": 21,
    "comments": 0,
-   "hours_live": 64.7,
-   "views_per_hour": 17.9,
+   "hours_live": 89.9,
+   "views_per_hour": 13.2,
    "source": "other"
   },
   {
@@ -139,11 +181,11 @@
    "published": "2026-12-10T14:22:36Z",
    "duration": "PT40S",
    "category_id": "28",
-   "views": 308,
+   "views": 312,
    "likes": 8,
    "comments": 0,
-   "hours_live": 71.8,
-   "views_per_hour": 4.3,
+   "hours_live": 97.0,
+   "views_per_hour": 3.2,
    "source": "other"
   },
   {
@@ -153,11 +195,11 @@
    "published": "2026-12-10T10:52:29Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 1183,
+   "views": 1185,
    "likes": 22,
    "comments": 0,
-   "hours_live": 75.3,
-   "views_per_hour": 15.7,
+   "hours_live": 100.5,
+   "views_per_hour": 11.8,
    "source": "other"
   },
   {
@@ -170,8 +212,8 @@
    "views": 284,
    "likes": 7,
    "comments": 0,
-   "hours_live": 79.7,
-   "views_per_hour": 3.6,
+   "hours_live": 104.8,
+   "views_per_hour": 2.7,
    "source": "other"
   },
   {
@@ -181,11 +223,11 @@
    "published": "2026-12-09T21:35:19Z",
    "duration": "PT27S",
    "category_id": "28",
-   "views": 1341,
+   "views": 1345,
    "likes": 22,
    "comments": 0,
-   "hours_live": 88.6,
-   "views_per_hour": 15.1,
+   "hours_live": 113.8,
+   "views_per_hour": 11.8,
    "source": "other"
   },
   {
@@ -198,8 +240,8 @@
    "views": 1322,
    "likes": 22,
    "comments": 1,
-   "hours_live": 112.7,
-   "views_per_hour": 11.7,
+   "hours_live": 137.8,
+   "views_per_hour": 9.6,
    "source": "other"
   },
   {
@@ -209,11 +251,11 @@
    "published": "2026-12-07T21:30:45Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1924,
+   "views": 1925,
    "likes": 28,
    "comments": 6,
-   "hours_live": 136.7,
-   "views_per_hour": 14.1,
+   "hours_live": 161.8,
+   "views_per_hour": 11.9,
    "source": "other"
   },
   {
@@ -226,8 +268,8 @@
    "views": 1453,
    "likes": 12,
    "comments": 0,
-   "hours_live": 160.6,
-   "views_per_hour": 9.0,
+   "hours_live": 185.8,
+   "views_per_hour": 7.8,
    "source": "other"
   },
   {
@@ -240,8 +282,8 @@
    "views": 1164,
    "likes": 26,
    "comments": 0,
-   "hours_live": 184.7,
-   "views_per_hour": 6.3,
+   "hours_live": 209.8,
+   "views_per_hour": 5.5,
    "source": "other"
   },
   {
@@ -254,8 +296,8 @@
    "views": 1375,
    "likes": 16,
    "comments": 0,
-   "hours_live": 208.6,
-   "views_per_hour": 6.6,
+   "hours_live": 233.7,
+   "views_per_hour": 5.9,
    "source": "other"
   },
   {
@@ -265,11 +307,11 @@
    "published": "2026-12-03T21:38:34Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 3389,
+   "views": 3391,
    "likes": 23,
    "comments": 0,
-   "hours_live": 232.6,
-   "views_per_hour": 14.6,
+   "hours_live": 257.7,
+   "views_per_hour": 13.2,
    "source": "other"
   }
  ]
