@@ -1,11 +1,25 @@
 {
- "updated": "2026-12-17T06:55Z",
+ "updated": "2026-12-17T16:19Z",
  "channel": {
-  "viewCount": 29768,
-  "subscriberCount": 33,
+  "viewCount": 49584,
+  "subscriberCount": 34,
   "videoCount": 28
  },
  "videos": [
+  {
+   "id": "9EbmpYXN1s0",
+   "url": "https://www.youtube.com/watch?v=9EbmpYXN1s0",
+   "title": "What If a Deer Jumps in Front of Your Car? #shorts",
+   "published": "2026-12-17T08:35:34Z",
+   "duration": "PT37S",
+   "category_id": "28",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "hours_live": 7.7,
+   "views_per_hour": 0.0,
+   "source": "other"
+  },
   {
    "id": "u5kixDZnTMU",
    "url": "https://www.youtube.com/watch?v=u5kixDZnTMU",
@@ -13,11 +27,11 @@
    "published": "2026-12-17T05:42:01Z",
    "duration": "PT40S",
    "category_id": "28",
-   "views": 0,
-   "likes": 0,
+   "views": 3,
+   "likes": 1,
    "comments": 0,
-   "hours_live": 1.2,
-   "views_per_hour": 0.0,
+   "hours_live": 10.6,
+   "views_per_hour": 0.3,
    "source": "other"
   },
   {
@@ -27,11 +41,11 @@
    "published": "2026-12-17T00:00:29Z",
    "duration": "PT40S",
    "category_id": "28",
-   "views": 610,
-   "likes": 12,
+   "views": 697,
+   "likes": 13,
    "comments": 0,
-   "hours_live": 6.9,
-   "views_per_hour": 88.1,
+   "hours_live": 16.3,
+   "views_per_hour": 42.7,
    "source": "other"
   },
   {
@@ -41,11 +55,11 @@
    "published": "2026-12-16T21:34:05Z",
    "duration": "PT29S",
    "category_id": "28",
-   "views": 18184,
-   "likes": 213,
+   "views": 19539,
+   "likes": 241,
    "comments": 4,
-   "hours_live": 9.4,
-   "views_per_hour": 1942.6,
+   "hours_live": 18.8,
+   "views_per_hour": 1041.9,
    "source": "other"
   },
   {
@@ -55,11 +69,11 @@
    "published": "2026-12-16T07:52:04Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 937,
+   "views": 944,
    "likes": 15,
    "comments": 0,
-   "hours_live": 23.1,
-   "views_per_hour": 40.6,
+   "hours_live": 32.5,
+   "views_per_hour": 29.1,
    "source": "other"
   },
   {
@@ -69,11 +83,11 @@
    "published": "2026-12-15T21:31:58Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1170,
+   "views": 1176,
    "likes": 18,
    "comments": 0,
-   "hours_live": 33.4,
-   "views_per_hour": 35.0,
+   "hours_live": 42.8,
+   "views_per_hour": 27.5,
    "source": "other"
   },
   {
@@ -83,11 +97,11 @@
    "published": "2026-12-15T19:35:49Z",
    "duration": "PT45S",
    "category_id": "28",
-   "views": 417,
+   "views": 422,
    "likes": 4,
    "comments": 0,
-   "hours_live": 35.3,
-   "views_per_hour": 11.8,
+   "hours_live": 44.7,
+   "views_per_hour": 9.4,
    "source": "other"
   },
   {
@@ -97,11 +111,11 @@
    "published": "2026-12-14T21:31:20Z",
    "duration": "PT31S",
    "category_id": "28",
-   "views": 1096,
+   "views": 1100,
    "likes": 15,
    "comments": 0,
-   "hours_live": 57.4,
-   "views_per_hour": 19.1,
+   "hours_live": 66.8,
+   "views_per_hour": 16.5,
    "source": "other"
   },
   {
@@ -111,11 +125,11 @@
    "published": "2026-12-14T13:56:20Z",
    "duration": "PT42S",
    "category_id": "28",
-   "views": 546,
+   "views": 548,
    "likes": 6,
    "comments": 0,
-   "hours_live": 65.0,
-   "views_per_hour": 8.4,
+   "hours_live": 74.4,
+   "views_per_hour": 7.4,
    "source": "other"
   },
   {
@@ -125,11 +139,11 @@
    "published": "2026-12-14T06:49:59Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 340,
+   "views": 341,
    "likes": 10,
    "comments": 0,
-   "hours_live": 72.1,
-   "views_per_hour": 4.7,
+   "hours_live": 81.5,
+   "views_per_hour": 4.2,
    "source": "other"
   },
   {
@@ -139,11 +153,11 @@
    "published": "2026-12-13T21:34:28Z",
    "duration": "PT29S",
    "category_id": "28",
-   "views": 1303,
+   "views": 1307,
    "likes": 37,
    "comments": 0,
-   "hours_live": 81.4,
-   "views_per_hour": 16.0,
+   "hours_live": 90.7,
+   "views_per_hour": 14.4,
    "source": "other"
   },
   {
@@ -153,11 +167,11 @@
    "published": "2026-12-13T13:14:45Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 1145,
+   "views": 1146,
    "likes": 19,
    "comments": 1,
-   "hours_live": 89.7,
-   "views_per_hour": 12.8,
+   "hours_live": 99.1,
+   "views_per_hour": 11.6,
    "source": "other"
   },
   {
@@ -167,11 +181,11 @@
    "published": "2026-12-13T06:42:45Z",
    "duration": "PT32S",
    "category_id": "28",
-   "views": 299,
+   "views": 300,
    "likes": 7,
    "comments": 0,
-   "hours_live": 96.2,
-   "views_per_hour": 3.1,
+   "hours_live": 105.6,
+   "views_per_hour": 2.8,
    "source": "other"
   },
   {
@@ -181,11 +195,11 @@
    "published": "2026-12-12T21:28:46Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 1147,
+   "views": 1148,
    "likes": 19,
    "comments": 0,
-   "hours_live": 105.4,
-   "views_per_hour": 10.9,
+   "hours_live": 114.8,
+   "views_per_hour": 10.0,
    "source": "other"
   },
   {
@@ -198,8 +212,8 @@
    "views": 1118,
    "likes": 22,
    "comments": 0,
-   "hours_live": 112.2,
-   "views_per_hour": 10.0,
+   "hours_live": 121.6,
+   "views_per_hour": 9.2,
    "source": "other"
   },
   {
@@ -212,8 +226,8 @@
    "views": 1112,
    "likes": 27,
    "comments": 2,
-   "hours_live": 118.4,
-   "views_per_hour": 9.4,
+   "hours_live": 127.8,
+   "views_per_hour": 8.7,
    "source": "other"
   },
   {
@@ -223,11 +237,11 @@
    "published": "2026-12-11T21:43:42Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 3180,
+   "views": 3182,
    "likes": 30,
    "comments": 0,
-   "hours_live": 129.2,
-   "views_per_hour": 24.6,
+   "hours_live": 138.6,
+   "views_per_hour": 23.0,
    "source": "other"
   },
   {
@@ -240,8 +254,8 @@
    "views": 246,
    "likes": 5,
    "comments": 0,
-   "hours_live": 135.9,
-   "views_per_hour": 1.8,
+   "hours_live": 145.3,
+   "views_per_hour": 1.7,
    "source": "other"
   },
   {
@@ -254,8 +268,8 @@
    "views": 798,
    "likes": 14,
    "comments": 0,
-   "hours_live": 142.6,
-   "views_per_hour": 5.6,
+   "hours_live": 152.0,
+   "views_per_hour": 5.2,
    "source": "other"
   },
   {
@@ -268,8 +282,8 @@
    "views": 1189,
    "likes": 21,
    "comments": 0,
-   "hours_live": 153.4,
-   "views_per_hour": 7.7,
+   "hours_live": 162.8,
+   "views_per_hour": 7.3,
    "source": "other"
   },
   {
@@ -282,8 +296,8 @@
    "views": 315,
    "likes": 8,
    "comments": 0,
-   "hours_live": 160.6,
-   "views_per_hour": 2.0,
+   "hours_live": 169.9,
+   "views_per_hour": 1.9,
    "source": "other"
   },
   {
@@ -296,8 +310,8 @@
    "views": 1197,
    "likes": 23,
    "comments": 0,
-   "hours_live": 164.1,
-   "views_per_hour": 7.3,
+   "hours_live": 173.4,
+   "views_per_hour": 6.9,
    "source": "other"
   },
   {
@@ -310,8 +324,8 @@
    "views": 285,
    "likes": 7,
    "comments": 0,
-   "hours_live": 168.4,
-   "views_per_hour": 1.7,
+   "hours_live": 177.8,
+   "views_per_hour": 1.6,
    "source": "other"
   },
   {
@@ -324,8 +338,8 @@
    "views": 1347,
    "likes": 22,
    "comments": 0,
-   "hours_live": 177.3,
-   "views_per_hour": 7.6,
+   "hours_live": 186.7,
+   "views_per_hour": 7.2,
    "source": "other"
   },
   {
@@ -338,8 +352,8 @@
    "views": 1323,
    "likes": 22,
    "comments": 1,
-   "hours_live": 201.4,
-   "views_per_hour": 6.6,
+   "hours_live": 210.8,
+   "views_per_hour": 6.3,
    "source": "other"
   },
   {
@@ -352,8 +366,8 @@
    "views": 1926,
    "likes": 28,
    "comments": 6,
-   "hours_live": 225.4,
-   "views_per_hour": 8.5,
+   "hours_live": 234.8,
+   "views_per_hour": 8.2,
    "source": "other"
   },
   {
@@ -366,8 +380,8 @@
    "views": 1454,
    "likes": 12,
    "comments": 0,
-   "hours_live": 249.3,
-   "views_per_hour": 5.8,
+   "hours_live": 258.7,
+   "views_per_hour": 5.6,
    "source": "other"
   },
   {
@@ -380,8 +394,8 @@
    "views": 1164,
    "likes": 26,
    "comments": 0,
-   "hours_live": 273.4,
-   "views_per_hour": 4.3,
+   "hours_live": 282.8,
+   "views_per_hour": 4.1,
    "source": "other"
   },
   {
@@ -394,8 +408,8 @@
    "views": 1375,
    "likes": 16,
    "comments": 0,
-   "hours_live": 297.3,
-   "views_per_hour": 4.6,
+   "hours_live": 306.7,
+   "views_per_hour": 4.5,
    "source": "other"
   },
   {
@@ -408,8 +422,8 @@
    "views": 3391,
    "likes": 23,
    "comments": 0,
-   "hours_live": 321.3,
-   "views_per_hour": 10.6,
+   "hours_live": 330.7,
+   "views_per_hour": 10.3,
    "source": "other"
   }
  ]
