@@ -1,37 +1,79 @@
 {
- "updated": "2026-12-17T16:19Z",
+ "updated": "2026-12-18T06:19Z",
  "channel": {
   "viewCount": 49584,
-  "subscriberCount": 34,
-  "videoCount": 28
+  "subscriberCount": 38,
+  "videoCount": 32
  },
  "videos": [
   {
-   "id": "9EbmpYXN1s0",
-   "url": "https://www.youtube.com/watch?v=9EbmpYXN1s0",
-   "title": "What If a Deer Jumps in Front of Your Car? #shorts",
-   "published": "2026-12-17T08:35:34Z",
-   "duration": "PT37S",
+   "id": "wKozTIL8jZQ",
+   "url": "https://www.youtube.com/watch?v=wKozTIL8jZQ",
+   "title": "Can Your Bladder Actually Burst? The Truth #shorts",
+   "published": "2026-12-18T05:07:12Z",
+   "duration": "PT41S",
    "category_id": "28",
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "hours_live": 7.7,
+   "hours_live": 1.2,
    "views_per_hour": 0.0,
+   "source": "other"
+  },
+  {
+   "id": "sY0DWFDM9DY",
+   "url": "https://www.youtube.com/watch?v=sY0DWFDM9DY",
+   "title": "What Happens When Your Ears Ring After a Concert? #shorts",
+   "published": "2026-12-18T02:00:04Z",
+   "duration": "PT40S",
+   "category_id": "28",
+   "views": 23,
+   "likes": 1,
+   "comments": 0,
+   "hours_live": 4.3,
+   "views_per_hour": 5.3,
+   "source": "other"
+  },
+  {
+   "id": "9EbmpYXN1s0",
+   "url": "https://www.youtube.com/watch?v=9EbmpYXN1s0",
+   "title": "What If a Deer Jumps in Front of Your Car? #shorts",
+   "published": "2026-12-18T00:00:03Z",
+   "duration": "PT37S",
+   "category_id": "28",
+   "views": 166,
+   "likes": 4,
+   "comments": 0,
+   "hours_live": 6.3,
+   "views_per_hour": 26.3,
+   "source": "other"
+  },
+  {
+   "id": "CZtOa_B7OPo",
+   "url": "https://www.youtube.com/watch?v=CZtOa_B7OPo",
+   "title": "Can Trees Explode in the Cold? #shorts",
+   "published": "2026-12-17T21:35:49Z",
+   "duration": "PT29S",
+   "category_id": "28",
+   "views": 1068,
+   "likes": 18,
+   "comments": 0,
+   "hours_live": 8.7,
+   "views_per_hour": 122.4,
    "source": "other"
   },
   {
    "id": "u5kixDZnTMU",
    "url": "https://www.youtube.com/watch?v=u5kixDZnTMU",
    "title": "What Happens If You Touch a Moonrock? The Hidden Danger #shorts",
-   "published": "2026-12-17T05:42:01Z",
+   "published": "2026-12-17T17:30:25Z",
    "duration": "PT40S",
    "category_id": "28",
-   "views": 3,
-   "likes": 1,
+   "views": 782,
+   "likes": 11,
    "comments": 0,
-   "hours_live": 10.6,
-   "views_per_hour": 0.3,
+   "hours_live": 12.8,
+   "views_per_hour": 61.0,
    "source": "other"
   },
   {
@@ -41,11 +83,11 @@
    "published": "2026-12-17T00:00:29Z",
    "duration": "PT40S",
    "category_id": "28",
-   "views": 697,
+   "views": 733,
    "likes": 13,
    "comments": 0,
-   "hours_live": 16.3,
-   "views_per_hour": 42.7,
+   "hours_live": 30.3,
+   "views_per_hour": 24.2,
    "source": "other"
   },
   {
@@ -55,11 +97,11 @@
    "published": "2026-12-16T21:34:05Z",
    "duration": "PT29S",
    "category_id": "28",
-   "views": 19539,
-   "likes": 241,
+   "views": 20341,
+   "likes": 243,
    "comments": 4,
-   "hours_live": 18.8,
-   "views_per_hour": 1041.9,
+   "hours_live": 32.8,
+   "views_per_hour": 621.1,
    "source": "other"
   },
   {
@@ -69,11 +111,11 @@
    "published": "2026-12-16T07:52:04Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 944,
+   "views": 943,
    "likes": 15,
    "comments": 0,
-   "hours_live": 32.5,
-   "views_per_hour": 29.1,
+   "hours_live": 46.5,
+   "views_per_hour": 20.3,
    "source": "other"
   },
   {
@@ -83,11 +125,11 @@
    "published": "2026-12-15T21:31:58Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1176,
+   "views": 1178,
    "likes": 18,
    "comments": 0,
-   "hours_live": 42.8,
-   "views_per_hour": 27.5,
+   "hours_live": 56.8,
+   "views_per_hour": 20.7,
    "source": "other"
   },
   {
@@ -97,11 +139,11 @@
    "published": "2026-12-15T19:35:49Z",
    "duration": "PT45S",
    "category_id": "28",
-   "views": 422,
+   "views": 421,
    "likes": 4,
    "comments": 0,
-   "hours_live": 44.7,
-   "views_per_hour": 9.4,
+   "hours_live": 58.7,
+   "views_per_hour": 7.2,
    "source": "other"
   },
   {
@@ -111,11 +153,11 @@
    "published": "2026-12-14T21:31:20Z",
    "duration": "PT31S",
    "category_id": "28",
-   "views": 1100,
+   "views": 1101,
    "likes": 15,
    "comments": 0,
-   "hours_live": 66.8,
-   "views_per_hour": 16.5,
+   "hours_live": 80.8,
+   "views_per_hour": 13.6,
    "source": "other"
   },
   {
@@ -125,11 +167,11 @@
    "published": "2026-12-14T13:56:20Z",
    "duration": "PT42S",
    "category_id": "28",
-   "views": 548,
+   "views": 546,
    "likes": 6,
    "comments": 0,
-   "hours_live": 74.4,
-   "views_per_hour": 7.4,
+   "hours_live": 88.4,
+   "views_per_hour": 6.2,
    "source": "other"
   },
   {
@@ -142,8 +184,8 @@
    "views": 341,
    "likes": 10,
    "comments": 0,
-   "hours_live": 81.5,
-   "views_per_hour": 4.2,
+   "hours_live": 95.5,
+   "views_per_hour": 3.6,
    "source": "other"
   },
   {
@@ -156,8 +198,8 @@
    "views": 1307,
    "likes": 37,
    "comments": 0,
-   "hours_live": 90.7,
-   "views_per_hour": 14.4,
+   "hours_live": 104.7,
+   "views_per_hour": 12.5,
    "source": "other"
   },
   {
@@ -167,11 +209,11 @@
    "published": "2026-12-13T13:14:45Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 1146,
+   "views": 1147,
    "likes": 19,
    "comments": 1,
-   "hours_live": 99.1,
-   "views_per_hour": 11.6,
+   "hours_live": 113.1,
+   "views_per_hour": 10.1,
    "source": "other"
   },
   {
@@ -184,8 +226,8 @@
    "views": 300,
    "likes": 7,
    "comments": 0,
-   "hours_live": 105.6,
-   "views_per_hour": 2.8,
+   "hours_live": 119.6,
+   "views_per_hour": 2.5,
    "source": "other"
   },
   {
@@ -195,11 +237,11 @@
    "published": "2026-12-12T21:28:46Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 1148,
+   "views": 1149,
    "likes": 19,
    "comments": 0,
-   "hours_live": 114.8,
-   "views_per_hour": 10.0,
+   "hours_live": 128.8,
+   "views_per_hour": 8.9,
    "source": "other"
   },
   {
@@ -212,8 +254,8 @@
    "views": 1118,
    "likes": 22,
    "comments": 0,
-   "hours_live": 121.6,
-   "views_per_hour": 9.2,
+   "hours_live": 135.6,
+   "views_per_hour": 8.2,
    "source": "other"
   },
   {
@@ -226,8 +268,8 @@
    "views": 1112,
    "likes": 27,
    "comments": 2,
-   "hours_live": 127.8,
-   "views_per_hour": 8.7,
+   "hours_live": 141.8,
+   "views_per_hour": 7.8,
    "source": "other"
   },
   {
@@ -237,11 +279,11 @@
    "published": "2026-12-11T21:43:42Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 3182,
+   "views": 3184,
    "likes": 30,
    "comments": 0,
-   "hours_live": 138.6,
-   "views_per_hour": 23.0,
+   "hours_live": 152.6,
+   "views_per_hour": 20.9,
    "source": "other"
   },
   {
@@ -254,8 +296,8 @@
    "views": 246,
    "likes": 5,
    "comments": 0,
-   "hours_live": 145.3,
-   "views_per_hour": 1.7,
+   "hours_live": 159.3,
+   "views_per_hour": 1.5,
    "source": "other"
   },
   {
@@ -268,8 +310,8 @@
    "views": 798,
    "likes": 14,
    "comments": 0,
-   "hours_live": 152.0,
-   "views_per_hour": 5.2,
+   "hours_live": 166.0,
+   "views_per_hour": 4.8,
    "source": "other"
   },
   {
@@ -282,8 +324,8 @@
    "views": 1189,
    "likes": 21,
    "comments": 0,
-   "hours_live": 162.8,
-   "views_per_hour": 7.3,
+   "hours_live": 176.8,
+   "views_per_hour": 6.7,
    "source": "other"
   },
   {
@@ -296,8 +338,8 @@
    "views": 315,
    "likes": 8,
    "comments": 0,
-   "hours_live": 169.9,
-   "views_per_hour": 1.9,
+   "hours_live": 183.9,
+   "views_per_hour": 1.7,
    "source": "other"
   },
   {
@@ -310,8 +352,8 @@
    "views": 1197,
    "likes": 23,
    "comments": 0,
-   "hours_live": 173.4,
-   "views_per_hour": 6.9,
+   "hours_live": 187.4,
+   "views_per_hour": 6.4,
    "source": "other"
   },
   {
@@ -324,8 +366,8 @@
    "views": 285,
    "likes": 7,
    "comments": 0,
-   "hours_live": 177.8,
-   "views_per_hour": 1.6,
+   "hours_live": 191.8,
+   "views_per_hour": 1.5,
    "source": "other"
   },
   {
@@ -338,8 +380,8 @@
    "views": 1347,
    "likes": 22,
    "comments": 0,
-   "hours_live": 186.7,
-   "views_per_hour": 7.2,
+   "hours_live": 200.7,
+   "views_per_hour": 6.7,
    "source": "other"
   },
   {
@@ -352,8 +394,8 @@
    "views": 1323,
    "likes": 22,
    "comments": 1,
-   "hours_live": 210.8,
-   "views_per_hour": 6.3,
+   "hours_live": 224.8,
+   "views_per_hour": 5.9,
    "source": "other"
   },
   {
@@ -366,8 +408,8 @@
    "views": 1926,
    "likes": 28,
    "comments": 6,
-   "hours_live": 234.8,
-   "views_per_hour": 8.2,
+   "hours_live": 248.8,
+   "views_per_hour": 7.7,
    "source": "other"
   },
   {
@@ -380,50 +422,8 @@
    "views": 1454,
    "likes": 12,
    "comments": 0,
-   "hours_live": 258.7,
-   "views_per_hour": 5.6,
-   "source": "other"
-  },
-  {
-   "id": "ADB_CuWmBEk",
-   "url": "https://www.youtube.com/watch?v=ADB_CuWmBEk",
-   "title": "Hoover Dam Concrete Needed 125 Years to Cool #shorts",
-   "published": "2026-12-05T21:31:49Z",
-   "duration": "PT30S",
-   "category_id": "28",
-   "views": 1164,
-   "likes": 26,
-   "comments": 0,
-   "hours_live": 282.8,
-   "views_per_hour": 4.1,
-   "source": "other"
-  },
-  {
-   "id": "jQZab9XzE4k",
-   "url": "https://www.youtube.com/watch?v=jQZab9XzE4k",
-   "title": "Can You Burp in Space? There's a Trick #shorts",
-   "published": "2026-12-04T21:39:03Z",
-   "duration": "PT28S",
-   "category_id": "28",
-   "views": 1375,
-   "likes": 16,
-   "comments": 0,
-   "hours_live": 306.7,
-   "views_per_hour": 4.5,
-   "source": "other"
-  },
-  {
-   "id": "ftoJ2njgidM",
-   "url": "https://www.youtube.com/watch?v=ftoJ2njgidM",
-   "title": "What If a Mountain Lion Attacked You? #shorts",
-   "published": "2026-12-03T21:38:34Z",
-   "duration": "PT28S",
-   "category_id": "28",
-   "views": 3391,
-   "likes": 23,
-   "comments": 0,
-   "hours_live": 330.7,
-   "views_per_hour": 10.3,
+   "hours_live": 272.7,
+   "views_per_hour": 5.3,
    "source": "other"
   }
  ]
