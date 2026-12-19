@@ -1,23 +1,37 @@
 {
- "updated": "2026-12-19T05:56Z",
+ "updated": "2026-12-19T15:23Z",
  "channel": {
-  "viewCount": 53471,
+  "viewCount": 54607,
   "subscriberCount": 38,
-  "videoCount": 36
+  "videoCount": 37
  },
  "videos": [
   {
    "id": "38LMituCvfg",
    "url": "https://www.youtube.com/watch?v=38LMituCvfg",
    "title": "What If You Fall Into a Grain Bin? The 4-Second Trap #shorts",
-   "published": "2026-12-19T05:01:57Z",
+   "published": "2026-12-19T14:30:07Z",
    "duration": "PT36S",
    "category_id": "28",
-   "views": 1,
-   "likes": 1,
+   "views": 136,
+   "likes": 3,
    "comments": 0,
    "hours_live": 1,
-   "views_per_hour": 1.0,
+   "views_per_hour": 136.0,
+   "source": "other"
+  },
+  {
+   "id": "xvAZ-Z1-u8Q",
+   "url": "https://www.youtube.com/watch?v=xvAZ-Z1-u8Q",
+   "title": "How Do Traffic Lights Know You Are There? #shorts",
+   "published": "2026-12-19T08:08:04Z",
+   "duration": "PT42S",
+   "category_id": "28",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "hours_live": 7.3,
+   "views_per_hour": 0.0,
    "source": "other"
   },
   {
@@ -27,11 +41,11 @@
    "published": "2026-12-19T02:00:30Z",
    "duration": "PT56S",
    "category_id": "28",
-   "views": 37,
-   "likes": 2,
+   "views": 119,
+   "likes": 4,
    "comments": 0,
-   "hours_live": 3.9,
-   "views_per_hour": 9.4,
+   "hours_live": 13.4,
+   "views_per_hour": 8.9,
    "source": "other"
   },
   {
@@ -41,11 +55,11 @@
    "published": "2026-12-19T00:00:31Z",
    "duration": "PT45S",
    "category_id": "28",
-   "views": 115,
-   "likes": 3,
+   "views": 173,
+   "likes": 4,
    "comments": 0,
-   "hours_live": 5.9,
-   "views_per_hour": 19.4,
+   "hours_live": 15.4,
+   "views_per_hour": 11.2,
    "source": "other"
   },
   {
@@ -55,11 +69,11 @@
    "published": "2026-12-18T21:35:42Z",
    "duration": "PT27S",
    "category_id": "28",
-   "views": 1016,
-   "likes": 8,
+   "views": 1096,
+   "likes": 9,
    "comments": 1,
-   "hours_live": 8.4,
-   "views_per_hour": 121.6,
+   "hours_live": 17.8,
+   "views_per_hour": 61.6,
    "source": "other"
   },
   {
@@ -69,11 +83,11 @@
    "published": "2026-12-18T17:30:08Z",
    "duration": "PT41S",
    "category_id": "28",
-   "views": 948,
+   "views": 1040,
    "likes": 21,
    "comments": 0,
-   "hours_live": 12.4,
-   "views_per_hour": 76.2,
+   "hours_live": 21.9,
+   "views_per_hour": 47.5,
    "source": "other"
   },
   {
@@ -83,11 +97,11 @@
    "published": "2026-12-18T02:00:04Z",
    "duration": "PT40S",
    "category_id": "28",
-   "views": 74,
+   "views": 87,
    "likes": 3,
    "comments": 0,
-   "hours_live": 27.9,
-   "views_per_hour": 2.6,
+   "hours_live": 37.4,
+   "views_per_hour": 2.3,
    "source": "other"
   },
   {
@@ -97,11 +111,11 @@
    "published": "2026-12-18T00:00:03Z",
    "duration": "PT37S",
    "category_id": "28",
-   "views": 790,
-   "likes": 14,
+   "views": 864,
+   "likes": 15,
    "comments": 0,
-   "hours_live": 29.9,
-   "views_per_hour": 26.4,
+   "hours_live": 39.4,
+   "views_per_hour": 21.9,
    "source": "other"
   },
   {
@@ -111,11 +125,11 @@
    "published": "2026-12-17T21:35:49Z",
    "duration": "PT29S",
    "category_id": "28",
-   "views": 1271,
+   "views": 1279,
    "likes": 21,
    "comments": 0,
-   "hours_live": 32.4,
-   "views_per_hour": 39.3,
+   "hours_live": 41.8,
+   "views_per_hour": 30.6,
    "source": "other"
   },
   {
@@ -128,8 +142,8 @@
    "views": 797,
    "likes": 11,
    "comments": 0,
-   "hours_live": 36.4,
-   "views_per_hour": 21.9,
+   "hours_live": 45.9,
+   "views_per_hour": 17.4,
    "source": "other"
   },
   {
@@ -142,8 +156,8 @@
    "views": 737,
    "likes": 13,
    "comments": 0,
-   "hours_live": 53.9,
-   "views_per_hour": 13.7,
+   "hours_live": 63.4,
+   "views_per_hour": 11.6,
    "source": "other"
   },
   {
@@ -153,11 +167,11 @@
    "published": "2026-12-16T21:34:05Z",
    "duration": "PT29S",
    "category_id": "28",
-   "views": 21197,
+   "views": 21232,
    "likes": 244,
    "comments": 4,
-   "hours_live": 56.4,
-   "views_per_hour": 376.0,
+   "hours_live": 65.8,
+   "views_per_hour": 322.5,
    "source": "other"
   },
   {
@@ -167,11 +181,11 @@
    "published": "2026-12-16T07:52:04Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 951,
+   "views": 952,
    "likes": 15,
    "comments": 0,
-   "hours_live": 70.1,
-   "views_per_hour": 13.6,
+   "hours_live": 79.5,
+   "views_per_hour": 12.0,
    "source": "other"
   },
   {
@@ -184,8 +198,8 @@
    "views": 1177,
    "likes": 18,
    "comments": 0,
-   "hours_live": 80.4,
-   "views_per_hour": 14.6,
+   "hours_live": 89.9,
+   "views_per_hour": 13.1,
    "source": "other"
   },
   {
@@ -195,11 +209,11 @@
    "published": "2026-12-15T19:35:49Z",
    "duration": "PT45S",
    "category_id": "28",
-   "views": 422,
+   "views": 424,
    "likes": 4,
    "comments": 0,
-   "hours_live": 82.4,
-   "views_per_hour": 5.1,
+   "hours_live": 91.8,
+   "views_per_hour": 4.6,
    "source": "other"
   },
   {
@@ -212,8 +226,8 @@
    "views": 1104,
    "likes": 15,
    "comments": 0,
-   "hours_live": 104.4,
-   "views_per_hour": 10.6,
+   "hours_live": 113.9,
+   "views_per_hour": 9.7,
    "source": "other"
   },
   {
@@ -223,11 +237,11 @@
    "published": "2026-12-14T13:56:20Z",
    "duration": "PT42S",
    "category_id": "28",
-   "views": 546,
+   "views": 547,
    "likes": 6,
    "comments": 0,
-   "hours_live": 112.0,
-   "views_per_hour": 4.9,
+   "hours_live": 121.5,
+   "views_per_hour": 4.5,
    "source": "other"
   },
   {
@@ -240,8 +254,8 @@
    "views": 341,
    "likes": 10,
    "comments": 0,
-   "hours_live": 119.1,
-   "views_per_hour": 2.9,
+   "hours_live": 128.6,
+   "views_per_hour": 2.7,
    "source": "other"
   },
   {
@@ -254,8 +268,8 @@
    "views": 1307,
    "likes": 37,
    "comments": 0,
-   "hours_live": 128.4,
-   "views_per_hour": 10.2,
+   "hours_live": 137.8,
+   "views_per_hour": 9.5,
    "source": "other"
   },
   {
@@ -268,8 +282,8 @@
    "views": 1147,
    "likes": 19,
    "comments": 1,
-   "hours_live": 136.7,
-   "views_per_hour": 8.4,
+   "hours_live": 146.1,
+   "views_per_hour": 7.8,
    "source": "other"
   },
   {
@@ -279,11 +293,11 @@
    "published": "2026-12-13T06:42:45Z",
    "duration": "PT32S",
    "category_id": "28",
-   "views": 300,
+   "views": 301,
    "likes": 7,
    "comments": 0,
-   "hours_live": 143.2,
-   "views_per_hour": 2.1,
+   "hours_live": 152.7,
+   "views_per_hour": 2.0,
    "source": "other"
   },
   {
@@ -296,8 +310,8 @@
    "views": 1150,
    "likes": 19,
    "comments": 0,
-   "hours_live": 152.5,
-   "views_per_hour": 7.5,
+   "hours_live": 161.9,
+   "views_per_hour": 7.1,
    "source": "other"
   },
   {
@@ -310,8 +324,8 @@
    "views": 1118,
    "likes": 22,
    "comments": 0,
-   "hours_live": 159.2,
-   "views_per_hour": 7.0,
+   "hours_live": 168.6,
+   "views_per_hour": 6.6,
    "source": "other"
   },
   {
@@ -324,8 +338,8 @@
    "views": 1112,
    "likes": 27,
    "comments": 2,
-   "hours_live": 165.4,
-   "views_per_hour": 6.7,
+   "hours_live": 174.9,
+   "views_per_hour": 6.4,
    "source": "other"
   },
   {
@@ -338,8 +352,8 @@
    "views": 3187,
    "likes": 30,
    "comments": 0,
-   "hours_live": 176.2,
-   "views_per_hour": 18.1,
+   "hours_live": 185.7,
+   "views_per_hour": 17.2,
    "source": "other"
   },
   {
@@ -352,7 +366,7 @@
    "views": 246,
    "likes": 5,
    "comments": 0,
-   "hours_live": 182.9,
+   "hours_live": 192.4,
    "views_per_hour": 1.3,
    "source": "other"
   },
@@ -366,8 +380,8 @@
    "views": 798,
    "likes": 14,
    "comments": 0,
-   "hours_live": 189.7,
-   "views_per_hour": 4.2,
+   "hours_live": 199.1,
+   "views_per_hour": 4.0,
    "source": "other"
   },
   {
@@ -380,8 +394,8 @@
    "views": 1190,
    "likes": 21,
    "comments": 0,
-   "hours_live": 200.5,
-   "views_per_hour": 5.9,
+   "hours_live": 209.9,
+   "views_per_hour": 5.7,
    "source": "other"
   },
   {
@@ -391,10 +405,10 @@
    "published": "2026-12-10T14:22:36Z",
    "duration": "PT40S",
    "category_id": "28",
-   "views": 315,
+   "views": 316,
    "likes": 8,
    "comments": 0,
-   "hours_live": 207.6,
+   "hours_live": 217.0,
    "views_per_hour": 1.5,
    "source": "other"
   },
@@ -408,22 +422,8 @@
    "views": 1197,
    "likes": 23,
    "comments": 0,
-   "hours_live": 211.1,
-   "views_per_hour": 5.7,
-   "source": "other"
-  },
-  {
-   "id": "kx0I33yOsBw",
-   "url": "https://www.youtube.com/watch?v=kx0I33yOsBw",
-   "title": "Why Are NYC Water Tanks Made of Wood? #shorts",
-   "published": "2026-12-10T06:31:25Z",
-   "duration": "PT41S",
-   "category_id": "28",
-   "views": 285,
-   "likes": 7,
-   "comments": 0,
-   "hours_live": 215.4,
-   "views_per_hour": 1.3,
+   "hours_live": 220.5,
+   "views_per_hour": 5.4,
    "source": "other"
   }
  ]
