@@ -1,22 +1,36 @@
 {
- "updated": "2026-12-22T07:21Z",
+ "updated": "2026-12-22T17:26Z",
  "channel": {
-  "viewCount": 62844,
-  "subscriberCount": 41,
-  "videoCount": 53
+  "viewCount": 65732,
+  "subscriberCount": 43,
+  "videoCount": 54
  },
  "videos": [
   {
    "id": "v3amKgXSjHo",
    "url": "https://www.youtube.com/watch?v=v3amKgXSjHo",
    "title": "Why Does the Moon Smell Like Gunpowder? #shorts",
-   "published": "2026-12-22T06:40:52Z",
+   "published": "2026-12-22T14:30:18Z",
    "duration": "PT38S",
+   "category_id": "28",
+   "views": 138,
+   "likes": 5,
+   "comments": 0,
+   "hours_live": 2.9,
+   "views_per_hour": 47.1,
+   "source": "other"
+  },
+  {
+   "id": "I1jJTGqu8JA",
+   "url": "https://www.youtube.com/watch?v=I1jJTGqu8JA",
+   "title": "What If You Fell Into A Sinkhole? The Hidden Danger #shorts",
+   "published": "2026-12-22T09:08:04Z",
+   "duration": "PT43S",
    "category_id": "28",
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "hours_live": 1,
+   "hours_live": 8.3,
    "views_per_hour": 0.0,
    "source": "other"
   },
@@ -27,11 +41,11 @@
    "published": "2026-12-22T02:00:03Z",
    "duration": "PT46S",
    "category_id": "28",
-   "views": 68,
-   "likes": 2,
+   "views": 184,
+   "likes": 5,
    "comments": 0,
-   "hours_live": 5.4,
-   "views_per_hour": 12.7,
+   "hours_live": 15.4,
+   "views_per_hour": 11.9,
    "source": "other"
   },
   {
@@ -41,11 +55,11 @@
    "published": "2026-12-22T00:00:08Z",
    "duration": "PT37S",
    "category_id": "28",
-   "views": 254,
-   "likes": 7,
+   "views": 326,
+   "likes": 8,
    "comments": 0,
-   "hours_live": 7.4,
-   "views_per_hour": 34.5,
+   "hours_live": 17.4,
+   "views_per_hour": 18.7,
    "source": "other"
   },
   {
@@ -55,11 +69,11 @@
    "published": "2026-12-21T21:30:00Z",
    "duration": "PT29S",
    "category_id": "28",
-   "views": 1175,
-   "likes": 16,
+   "views": 1262,
+   "likes": 18,
    "comments": 0,
-   "hours_live": 9.9,
-   "views_per_hour": 119.2,
+   "hours_live": 19.9,
+   "views_per_hour": 63.3,
    "source": "other"
   },
   {
@@ -69,11 +83,11 @@
    "published": "2026-12-21T19:30:15Z",
    "duration": "PT47S",
    "category_id": "28",
-   "views": 43,
-   "likes": 0,
+   "views": 52,
+   "likes": 1,
    "comments": 0,
-   "hours_live": 11.9,
-   "views_per_hour": 3.6,
+   "hours_live": 21.9,
+   "views_per_hour": 2.4,
    "source": "other"
   },
   {
@@ -86,8 +100,8 @@
    "views": 13,
    "likes": 0,
    "comments": 0,
-   "hours_live": 12.8,
-   "views_per_hour": 1.0,
+   "hours_live": 22.9,
+   "views_per_hour": 0.6,
    "source": "other"
   },
   {
@@ -97,11 +111,11 @@
    "published": "2026-12-21T17:30:04Z",
    "duration": "PT42S",
    "category_id": "28",
-   "views": 515,
-   "likes": 9,
+   "views": 672,
+   "likes": 10,
    "comments": 0,
-   "hours_live": 13.9,
-   "views_per_hour": 37.2,
+   "hours_live": 23.9,
+   "views_per_hour": 28.1,
    "source": "other"
   },
   {
@@ -111,11 +125,11 @@
    "published": "2026-12-21T14:30:08Z",
    "duration": "PT37S",
    "category_id": "28",
-   "views": 56,
+   "views": 67,
    "likes": 2,
    "comments": 0,
-   "hours_live": 16.9,
-   "views_per_hour": 3.3,
+   "hours_live": 26.9,
+   "views_per_hour": 2.5,
    "source": "other"
   },
   {
@@ -125,11 +139,11 @@
    "published": "2026-12-21T02:00:38Z",
    "duration": "PT42S",
    "category_id": "28",
-   "views": 289,
+   "views": 302,
    "likes": 6,
    "comments": 0,
-   "hours_live": 29.3,
-   "views_per_hour": 9.8,
+   "hours_live": 39.4,
+   "views_per_hour": 7.7,
    "source": "other"
   },
   {
@@ -139,11 +153,11 @@
    "published": "2026-12-21T00:00:09Z",
    "duration": "PT34S",
    "category_id": "28",
-   "views": 762,
-   "likes": 5,
+   "views": 844,
+   "likes": 6,
    "comments": 0,
-   "hours_live": 31.4,
-   "views_per_hour": 24.3,
+   "hours_live": 41.4,
+   "views_per_hour": 20.4,
    "source": "other"
   },
   {
@@ -153,11 +167,11 @@
    "published": "2026-12-20T21:29:20Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1033,
+   "views": 1038,
    "likes": 14,
    "comments": 0,
-   "hours_live": 33.9,
-   "views_per_hour": 30.5,
+   "hours_live": 43.9,
+   "views_per_hour": 23.6,
    "source": "other"
   },
   {
@@ -167,11 +181,11 @@
    "published": "2026-12-20T19:06:52Z",
    "duration": "PT8M29S",
    "category_id": "28",
-   "views": 66,
+   "views": 71,
    "likes": 2,
    "comments": 0,
-   "hours_live": 36.2,
-   "views_per_hour": 1.8,
+   "hours_live": 46.3,
+   "views_per_hour": 1.5,
    "source": "other"
   },
   {
@@ -181,11 +195,11 @@
    "published": "2026-12-20T14:30:00Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 246,
+   "views": 263,
    "likes": 3,
    "comments": 0,
-   "hours_live": 40.9,
-   "views_per_hour": 6.0,
+   "hours_live": 50.9,
+   "views_per_hour": 5.2,
    "source": "other"
   },
   {
@@ -198,8 +212,8 @@
    "views": 385,
    "likes": 3,
    "comments": 0,
-   "hours_live": 53.4,
-   "views_per_hour": 7.2,
+   "hours_live": 63.4,
+   "views_per_hour": 6.1,
    "source": "other"
   },
   {
@@ -212,8 +226,8 @@
    "views": 36,
    "likes": 2,
    "comments": 0,
-   "hours_live": 55.3,
-   "views_per_hour": 0.7,
+   "hours_live": 65.4,
+   "views_per_hour": 0.6,
    "source": "other"
   },
   {
@@ -223,11 +237,11 @@
    "published": "2026-12-19T21:31:24Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1466,
+   "views": 1467,
    "likes": 17,
    "comments": 0,
-   "hours_live": 57.8,
-   "views_per_hour": 25.3,
+   "hours_live": 67.9,
+   "views_per_hour": 21.6,
    "source": "other"
   },
   {
@@ -240,8 +254,8 @@
    "views": 453,
    "likes": 7,
    "comments": 0,
-   "hours_live": 61.9,
-   "views_per_hour": 7.3,
+   "hours_live": 71.9,
+   "views_per_hour": 6.3,
    "source": "other"
   },
   {
@@ -254,8 +268,8 @@
    "views": 543,
    "likes": 8,
    "comments": 0,
-   "hours_live": 64.9,
-   "views_per_hour": 8.4,
+   "hours_live": 74.9,
+   "views_per_hour": 7.2,
    "source": "other"
   },
   {
@@ -268,8 +282,8 @@
    "views": 171,
    "likes": 4,
    "comments": 0,
-   "hours_live": 77.4,
-   "views_per_hour": 2.2,
+   "hours_live": 87.4,
+   "views_per_hour": 2.0,
    "source": "other"
   },
   {
@@ -279,11 +293,11 @@
    "published": "2026-12-19T00:00:31Z",
    "duration": "PT45S",
    "category_id": "28",
-   "views": 307,
+   "views": 309,
    "likes": 6,
    "comments": 0,
-   "hours_live": 79.4,
-   "views_per_hour": 3.9,
+   "hours_live": 89.4,
+   "views_per_hour": 3.5,
    "source": "other"
   },
   {
@@ -293,11 +307,11 @@
    "published": "2026-12-18T21:35:42Z",
    "duration": "PT27S",
    "category_id": "28",
-   "views": 1187,
+   "views": 1188,
    "likes": 9,
    "comments": 1,
-   "hours_live": 81.8,
-   "views_per_hour": 14.5,
+   "hours_live": 91.8,
+   "views_per_hour": 12.9,
    "source": "other"
   },
   {
@@ -310,8 +324,8 @@
    "views": 1061,
    "likes": 21,
    "comments": 0,
-   "hours_live": 85.9,
-   "views_per_hour": 12.4,
+   "hours_live": 95.9,
+   "views_per_hour": 11.1,
    "source": "other"
   },
   {
@@ -324,8 +338,8 @@
    "views": 114,
    "likes": 3,
    "comments": 0,
-   "hours_live": 101.4,
-   "views_per_hour": 1.1,
+   "hours_live": 111.4,
+   "views_per_hour": 1.0,
    "source": "other"
   },
   {
@@ -338,8 +352,8 @@
    "views": 863,
    "likes": 15,
    "comments": 0,
-   "hours_live": 103.4,
-   "views_per_hour": 8.3,
+   "hours_live": 113.4,
+   "views_per_hour": 7.6,
    "source": "other"
   },
   {
@@ -349,11 +363,11 @@
    "published": "2026-12-17T21:35:49Z",
    "duration": "PT29S",
    "category_id": "28",
-   "views": 1300,
+   "views": 1301,
    "likes": 21,
    "comments": 0,
-   "hours_live": 105.8,
-   "views_per_hour": 12.3,
+   "hours_live": 115.8,
+   "views_per_hour": 11.2,
    "source": "other"
   },
   {
@@ -366,8 +380,8 @@
    "views": 803,
    "likes": 11,
    "comments": 0,
-   "hours_live": 109.9,
-   "views_per_hour": 7.3,
+   "hours_live": 119.9,
+   "views_per_hour": 6.7,
    "source": "other"
   },
   {
@@ -380,8 +394,8 @@
    "views": 734,
    "likes": 13,
    "comments": 0,
-   "hours_live": 127.4,
-   "views_per_hour": 5.8,
+   "hours_live": 137.4,
+   "views_per_hour": 5.3,
    "source": "other"
   },
   {
@@ -391,11 +405,11 @@
    "published": "2026-12-16T21:34:05Z",
    "duration": "PT29S",
    "category_id": "28",
-   "views": 21609,
-   "likes": 244,
+   "views": 21643,
+   "likes": 245,
    "comments": 4,
-   "hours_live": 129.8,
-   "views_per_hour": 166.5,
+   "hours_live": 139.9,
+   "views_per_hour": 154.7,
    "source": "other"
   },
   {
@@ -408,22 +422,8 @@
    "views": 951,
    "likes": 15,
    "comments": 0,
-   "hours_live": 143.5,
-   "views_per_hour": 6.6,
-   "source": "other"
-  },
-  {
-   "id": "qBf3_G3ZO7g",
-   "url": "https://www.youtube.com/watch?v=qBf3_G3ZO7g",
-   "title": "Space Without a Spacesuit: Would You Explode? #shorts",
-   "published": "2026-12-15T21:31:58Z",
-   "duration": "PT30S",
-   "category_id": "28",
-   "views": 1178,
-   "likes": 18,
-   "comments": 0,
-   "hours_live": 153.8,
-   "views_per_hour": 7.7,
+   "hours_live": 153.6,
+   "views_per_hour": 6.2,
    "source": "other"
   }
  ]
