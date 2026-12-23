@@ -1,11 +1,81 @@
 {
- "updated": "2026-12-22T17:26Z",
+ "updated": "2026-12-23T06:55Z",
  "channel": {
-  "viewCount": 65732,
-  "subscriberCount": 43,
-  "videoCount": 54
+  "viewCount": 66847,
+  "subscriberCount": 44,
+  "videoCount": 58
  },
  "videos": [
+  {
+   "id": "dC_iyZWLYNg",
+   "url": "https://www.youtube.com/watch?v=dC_iyZWLYNg",
+   "title": "What Happens If You Hold in Your Poop? The Gross Truth #shorts",
+   "published": "2026-12-23T05:56:06Z",
+   "duration": "PT47S",
+   "category_id": "28",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "hours_live": 1,
+   "views_per_hour": 0.0,
+   "source": "other"
+  },
+  {
+   "id": "8UP6aEAdtuY",
+   "url": "https://www.youtube.com/watch?v=8UP6aEAdtuY",
+   "title": "Why Licking Chapped Lips Makes Them Worse #shorts",
+   "published": "2026-12-23T00:00:07Z",
+   "duration": "PT41S",
+   "category_id": "28",
+   "views": 170,
+   "likes": 5,
+   "comments": 0,
+   "hours_live": 6.9,
+   "views_per_hour": 24.6,
+   "source": "other"
+  },
+  {
+   "id": "hvM4z10Z7QY",
+   "url": "https://www.youtube.com/watch?v=hvM4z10Z7QY",
+   "title": "What If You Licked a Frozen Pole? Don't Pull #shorts",
+   "published": "2026-12-22T21:34:39Z",
+   "duration": "PT28S",
+   "category_id": "28",
+   "views": 1039,
+   "likes": 6,
+   "comments": 0,
+   "hours_live": 9.3,
+   "views_per_hour": 111.1,
+   "source": "other"
+  },
+  {
+   "id": "GDluBsviHCM",
+   "url": "https://www.youtube.com/watch?v=GDluBsviHCM",
+   "title": "What If You Touch Your Eyeball? Your Heart Can Slow",
+   "published": "2026-12-22T18:56:49Z",
+   "duration": "PT8M20S",
+   "category_id": "28",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "hours_live": 12.0,
+   "views_per_hour": 0.1,
+   "source": "other"
+  },
+  {
+   "id": "I1jJTGqu8JA",
+   "url": "https://www.youtube.com/watch?v=I1jJTGqu8JA",
+   "title": "What If You Fell Into A Sinkhole? The Hidden Danger #shorts",
+   "published": "2026-12-22T17:30:17Z",
+   "duration": "PT43S",
+   "category_id": "28",
+   "views": 14,
+   "likes": 1,
+   "comments": 0,
+   "hours_live": 13.4,
+   "views_per_hour": 1.0,
+   "source": "other"
+  },
   {
    "id": "v3amKgXSjHo",
    "url": "https://www.youtube.com/watch?v=v3amKgXSjHo",
@@ -13,25 +83,11 @@
    "published": "2026-12-22T14:30:18Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 138,
-   "likes": 5,
+   "views": 331,
+   "likes": 8,
    "comments": 0,
-   "hours_live": 2.9,
-   "views_per_hour": 47.1,
-   "source": "other"
-  },
-  {
-   "id": "I1jJTGqu8JA",
-   "url": "https://www.youtube.com/watch?v=I1jJTGqu8JA",
-   "title": "What If You Fell Into A Sinkhole? The Hidden Danger #shorts",
-   "published": "2026-12-22T09:08:04Z",
-   "duration": "PT43S",
-   "category_id": "28",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "hours_live": 8.3,
-   "views_per_hour": 0.0,
+   "hours_live": 16.4,
+   "views_per_hour": 20.2,
    "source": "other"
   },
   {
@@ -41,11 +97,11 @@
    "published": "2026-12-22T02:00:03Z",
    "duration": "PT46S",
    "category_id": "28",
-   "views": 184,
-   "likes": 5,
+   "views": 280,
+   "likes": 7,
    "comments": 0,
-   "hours_live": 15.4,
-   "views_per_hour": 11.9,
+   "hours_live": 28.9,
+   "views_per_hour": 9.7,
    "source": "other"
   },
   {
@@ -55,11 +111,11 @@
    "published": "2026-12-22T00:00:08Z",
    "duration": "PT37S",
    "category_id": "28",
-   "views": 326,
-   "likes": 8,
+   "views": 539,
+   "likes": 13,
    "comments": 0,
-   "hours_live": 17.4,
-   "views_per_hour": 18.7,
+   "hours_live": 30.9,
+   "views_per_hour": 17.4,
    "source": "other"
   },
   {
@@ -69,11 +125,11 @@
    "published": "2026-12-21T21:30:00Z",
    "duration": "PT29S",
    "category_id": "28",
-   "views": 1262,
-   "likes": 18,
+   "views": 1332,
+   "likes": 19,
    "comments": 0,
-   "hours_live": 19.9,
-   "views_per_hour": 63.3,
+   "hours_live": 33.4,
+   "views_per_hour": 39.8,
    "source": "other"
   },
   {
@@ -83,11 +139,11 @@
    "published": "2026-12-21T19:30:15Z",
    "duration": "PT47S",
    "category_id": "28",
-   "views": 52,
-   "likes": 1,
+   "views": 67,
+   "likes": 2,
    "comments": 0,
-   "hours_live": 21.9,
-   "views_per_hour": 2.4,
+   "hours_live": 35.4,
+   "views_per_hour": 1.9,
    "source": "other"
   },
   {
@@ -100,8 +156,8 @@
    "views": 13,
    "likes": 0,
    "comments": 0,
-   "hours_live": 22.9,
-   "views_per_hour": 0.6,
+   "hours_live": 36.4,
+   "views_per_hour": 0.4,
    "source": "other"
   },
   {
@@ -111,11 +167,11 @@
    "published": "2026-12-21T17:30:04Z",
    "duration": "PT42S",
    "category_id": "28",
-   "views": 672,
-   "likes": 10,
+   "views": 916,
+   "likes": 11,
    "comments": 0,
-   "hours_live": 23.9,
-   "views_per_hour": 28.1,
+   "hours_live": 37.4,
+   "views_per_hour": 24.5,
    "source": "other"
   },
   {
@@ -125,11 +181,11 @@
    "published": "2026-12-21T14:30:08Z",
    "duration": "PT37S",
    "category_id": "28",
-   "views": 67,
-   "likes": 2,
+   "views": 78,
+   "likes": 3,
    "comments": 0,
-   "hours_live": 26.9,
-   "views_per_hour": 2.5,
+   "hours_live": 40.4,
+   "views_per_hour": 1.9,
    "source": "other"
   },
   {
@@ -139,11 +195,11 @@
    "published": "2026-12-21T02:00:38Z",
    "duration": "PT42S",
    "category_id": "28",
-   "views": 302,
+   "views": 322,
    "likes": 6,
    "comments": 0,
-   "hours_live": 39.4,
-   "views_per_hour": 7.7,
+   "hours_live": 52.9,
+   "views_per_hour": 6.1,
    "source": "other"
   },
   {
@@ -153,11 +209,11 @@
    "published": "2026-12-21T00:00:09Z",
    "duration": "PT34S",
    "category_id": "28",
-   "views": 844,
+   "views": 882,
    "likes": 6,
    "comments": 0,
-   "hours_live": 41.4,
-   "views_per_hour": 20.4,
+   "hours_live": 54.9,
+   "views_per_hour": 16.1,
    "source": "other"
   },
   {
@@ -167,11 +223,11 @@
    "published": "2026-12-20T21:29:20Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1038,
+   "views": 1039,
    "likes": 14,
    "comments": 0,
-   "hours_live": 43.9,
-   "views_per_hour": 23.6,
+   "hours_live": 57.4,
+   "views_per_hour": 18.1,
    "source": "other"
   },
   {
@@ -181,11 +237,11 @@
    "published": "2026-12-20T19:06:52Z",
    "duration": "PT8M29S",
    "category_id": "28",
-   "views": 71,
+   "views": 74,
    "likes": 2,
    "comments": 0,
-   "hours_live": 46.3,
-   "views_per_hour": 1.5,
+   "hours_live": 59.8,
+   "views_per_hour": 1.2,
    "source": "other"
   },
   {
@@ -195,11 +251,11 @@
    "published": "2026-12-20T14:30:00Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 263,
+   "views": 264,
    "likes": 3,
    "comments": 0,
-   "hours_live": 50.9,
-   "views_per_hour": 5.2,
+   "hours_live": 64.4,
+   "views_per_hour": 4.1,
    "source": "other"
   },
   {
@@ -209,11 +265,11 @@
    "published": "2026-12-20T02:00:02Z",
    "duration": "PT40S",
    "category_id": "28",
-   "views": 385,
+   "views": 390,
    "likes": 3,
    "comments": 0,
-   "hours_live": 63.4,
-   "views_per_hour": 6.1,
+   "hours_live": 76.9,
+   "views_per_hour": 5.1,
    "source": "other"
   },
   {
@@ -223,11 +279,11 @@
    "published": "2026-12-20T00:00:35Z",
    "duration": "PT44S",
    "category_id": "28",
-   "views": 36,
+   "views": 37,
    "likes": 2,
    "comments": 0,
-   "hours_live": 65.4,
-   "views_per_hour": 0.6,
+   "hours_live": 78.9,
+   "views_per_hour": 0.5,
    "source": "other"
   },
   {
@@ -237,11 +293,11 @@
    "published": "2026-12-19T21:31:24Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1467,
+   "views": 1473,
    "likes": 17,
    "comments": 0,
-   "hours_live": 67.9,
-   "views_per_hour": 21.6,
+   "hours_live": 81.4,
+   "views_per_hour": 18.1,
    "source": "other"
   },
   {
@@ -254,8 +310,8 @@
    "views": 453,
    "likes": 7,
    "comments": 0,
-   "hours_live": 71.9,
-   "views_per_hour": 6.3,
+   "hours_live": 85.4,
+   "views_per_hour": 5.3,
    "source": "other"
   },
   {
@@ -265,11 +321,11 @@
    "published": "2026-12-19T14:30:07Z",
    "duration": "PT36S",
    "category_id": "28",
-   "views": 543,
+   "views": 544,
    "likes": 8,
    "comments": 0,
-   "hours_live": 74.9,
-   "views_per_hour": 7.2,
+   "hours_live": 88.4,
+   "views_per_hour": 6.2,
    "source": "other"
   },
   {
@@ -282,8 +338,8 @@
    "views": 171,
    "likes": 4,
    "comments": 0,
-   "hours_live": 87.4,
-   "views_per_hour": 2.0,
+   "hours_live": 100.9,
+   "views_per_hour": 1.7,
    "source": "other"
   },
   {
@@ -296,8 +352,8 @@
    "views": 309,
    "likes": 6,
    "comments": 0,
-   "hours_live": 89.4,
-   "views_per_hour": 3.5,
+   "hours_live": 102.9,
+   "views_per_hour": 3.0,
    "source": "other"
   },
   {
@@ -310,8 +366,8 @@
    "views": 1188,
    "likes": 9,
    "comments": 1,
-   "hours_live": 91.8,
-   "views_per_hour": 12.9,
+   "hours_live": 105.3,
+   "views_per_hour": 11.3,
    "source": "other"
   },
   {
@@ -324,8 +380,8 @@
    "views": 1061,
    "likes": 21,
    "comments": 0,
-   "hours_live": 95.9,
-   "views_per_hour": 11.1,
+   "hours_live": 109.4,
+   "views_per_hour": 9.7,
    "source": "other"
   },
   {
@@ -338,8 +394,8 @@
    "views": 114,
    "likes": 3,
    "comments": 0,
-   "hours_live": 111.4,
-   "views_per_hour": 1.0,
+   "hours_live": 124.9,
+   "views_per_hour": 0.9,
    "source": "other"
   },
   {
@@ -352,8 +408,8 @@
    "views": 863,
    "likes": 15,
    "comments": 0,
-   "hours_live": 113.4,
-   "views_per_hour": 7.6,
+   "hours_live": 126.9,
+   "views_per_hour": 6.8,
    "source": "other"
   },
   {
@@ -363,67 +419,11 @@
    "published": "2026-12-17T21:35:49Z",
    "duration": "PT29S",
    "category_id": "28",
-   "views": 1301,
+   "views": 1302,
    "likes": 21,
    "comments": 0,
-   "hours_live": 115.8,
-   "views_per_hour": 11.2,
-   "source": "other"
-  },
-  {
-   "id": "u5kixDZnTMU",
-   "url": "https://www.youtube.com/watch?v=u5kixDZnTMU",
-   "title": "What Happens If You Touch a Moonrock? The Hidden Danger #shorts",
-   "published": "2026-12-17T17:30:25Z",
-   "duration": "PT40S",
-   "category_id": "28",
-   "views": 803,
-   "likes": 11,
-   "comments": 0,
-   "hours_live": 119.9,
-   "views_per_hour": 6.7,
-   "source": "other"
-  },
-  {
-   "id": "nt29r2KcLRU",
-   "url": "https://www.youtube.com/watch?v=nt29r2KcLRU",
-   "title": "Can Astronauts Cry in Space? The Surprising Danger #shorts",
-   "published": "2026-12-17T00:00:29Z",
-   "duration": "PT40S",
-   "category_id": "28",
-   "views": 734,
-   "likes": 13,
-   "comments": 0,
-   "hours_live": 137.4,
-   "views_per_hour": 5.3,
-   "source": "other"
-  },
-  {
-   "id": "DoKBqq8rfDQ",
-   "url": "https://www.youtube.com/watch?v=DoKBqq8rfDQ",
-   "title": "Can a Whale Swallow You Whole? #shorts",
-   "published": "2026-12-16T21:34:05Z",
-   "duration": "PT29S",
-   "category_id": "28",
-   "views": 21643,
-   "likes": 245,
-   "comments": 4,
-   "hours_live": 139.9,
-   "views_per_hour": 154.7,
-   "source": "other"
-  },
-  {
-   "id": "sG6IsK5dkMA",
-   "url": "https://www.youtube.com/watch?v=sG6IsK5dkMA",
-   "title": "What If Metal Touches in Space? Cold Welding #shorts",
-   "published": "2026-12-16T07:52:04Z",
-   "duration": "PT38S",
-   "category_id": "28",
-   "views": 951,
-   "likes": 15,
-   "comments": 0,
-   "hours_live": 153.6,
-   "views_per_hour": 6.2,
+   "hours_live": 129.3,
+   "views_per_hour": 10.1,
    "source": "other"
   }
  ]
