@@ -1,23 +1,37 @@
 {
- "updated": "2026-12-23T06:55Z",
+ "updated": "2026-12-23T17:04Z",
  "channel": {
-  "viewCount": 66847,
-  "subscriberCount": 44,
-  "videoCount": 58
+  "viewCount": 68596,
+  "subscriberCount": 45,
+  "videoCount": 59
  },
  "videos": [
   {
-   "id": "dC_iyZWLYNg",
-   "url": "https://www.youtube.com/watch?v=dC_iyZWLYNg",
-   "title": "What Happens If You Hold in Your Poop? The Gross Truth #shorts",
-   "published": "2026-12-23T05:56:06Z",
-   "duration": "PT47S",
+   "id": "9kz-HiIGPGA",
+   "url": "https://www.youtube.com/watch?v=9kz-HiIGPGA",
+   "title": "What Happens If You Sleep With Contact Lenses In? #shorts",
+   "published": "2026-12-23T15:50:45Z",
+   "duration": "PT46S",
    "category_id": "28",
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "hours_live": 1,
+   "hours_live": 1.2,
    "views_per_hour": 0.0,
+   "source": "other"
+  },
+  {
+   "id": "dC_iyZWLYNg",
+   "url": "https://www.youtube.com/watch?v=dC_iyZWLYNg",
+   "title": "What Happens If You Hold in Your Poop? The Gross Truth #shorts",
+   "published": "2026-12-23T14:30:25Z",
+   "duration": "PT47S",
+   "category_id": "28",
+   "views": 62,
+   "likes": 1,
+   "comments": 0,
+   "hours_live": 2.6,
+   "views_per_hour": 24.2,
    "source": "other"
   },
   {
@@ -27,11 +41,11 @@
    "published": "2026-12-23T00:00:07Z",
    "duration": "PT41S",
    "category_id": "28",
-   "views": 170,
-   "likes": 5,
+   "views": 382,
+   "likes": 10,
    "comments": 0,
-   "hours_live": 6.9,
-   "views_per_hour": 24.6,
+   "hours_live": 17.1,
+   "views_per_hour": 22.4,
    "source": "other"
   },
   {
@@ -41,11 +55,11 @@
    "published": "2026-12-22T21:34:39Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 1039,
-   "likes": 6,
+   "views": 1079,
+   "likes": 8,
    "comments": 0,
-   "hours_live": 9.3,
-   "views_per_hour": 111.1,
+   "hours_live": 19.5,
+   "views_per_hour": 55.4,
    "source": "other"
   },
   {
@@ -55,11 +69,11 @@
    "published": "2026-12-22T18:56:49Z",
    "duration": "PT8M20S",
    "category_id": "28",
-   "views": 1,
-   "likes": 0,
+   "views": 21,
+   "likes": 1,
    "comments": 0,
-   "hours_live": 12.0,
-   "views_per_hour": 0.1,
+   "hours_live": 22.1,
+   "views_per_hour": 0.9,
    "source": "other"
   },
   {
@@ -69,11 +83,11 @@
    "published": "2026-12-22T17:30:17Z",
    "duration": "PT43S",
    "category_id": "28",
-   "views": 14,
-   "likes": 1,
+   "views": 25,
+   "likes": 2,
    "comments": 0,
-   "hours_live": 13.4,
-   "views_per_hour": 1.0,
+   "hours_live": 23.6,
+   "views_per_hour": 1.1,
    "source": "other"
   },
   {
@@ -83,11 +97,11 @@
    "published": "2026-12-22T14:30:18Z",
    "duration": "PT38S",
    "category_id": "28",
-   "views": 331,
-   "likes": 8,
+   "views": 341,
+   "likes": 9,
    "comments": 0,
-   "hours_live": 16.4,
-   "views_per_hour": 20.2,
+   "hours_live": 26.6,
+   "views_per_hour": 12.8,
    "source": "other"
   },
   {
@@ -97,11 +111,11 @@
    "published": "2026-12-22T02:00:03Z",
    "duration": "PT46S",
    "category_id": "28",
-   "views": 280,
-   "likes": 7,
+   "views": 290,
+   "likes": 8,
    "comments": 0,
-   "hours_live": 28.9,
-   "views_per_hour": 9.7,
+   "hours_live": 39.1,
+   "views_per_hour": 7.4,
    "source": "other"
   },
   {
@@ -111,11 +125,11 @@
    "published": "2026-12-22T00:00:08Z",
    "duration": "PT37S",
    "category_id": "28",
-   "views": 539,
-   "likes": 13,
+   "views": 556,
+   "likes": 14,
    "comments": 0,
-   "hours_live": 30.9,
-   "views_per_hour": 17.4,
+   "hours_live": 41.1,
+   "views_per_hour": 13.5,
    "source": "other"
   },
   {
@@ -125,11 +139,11 @@
    "published": "2026-12-21T21:30:00Z",
    "duration": "PT29S",
    "category_id": "28",
-   "views": 1332,
-   "likes": 19,
+   "views": 1343,
+   "likes": 20,
    "comments": 0,
-   "hours_live": 33.4,
-   "views_per_hour": 39.8,
+   "hours_live": 43.6,
+   "views_per_hour": 30.8,
    "source": "other"
   },
   {
@@ -139,11 +153,11 @@
    "published": "2026-12-21T19:30:15Z",
    "duration": "PT47S",
    "category_id": "28",
-   "views": 67,
-   "likes": 2,
+   "views": 69,
+   "likes": 3,
    "comments": 0,
-   "hours_live": 35.4,
-   "views_per_hour": 1.9,
+   "hours_live": 45.6,
+   "views_per_hour": 1.5,
    "source": "other"
   },
   {
@@ -153,11 +167,11 @@
    "published": "2026-12-21T18:32:58Z",
    "duration": "PT8M18S",
    "category_id": "28",
-   "views": 13,
-   "likes": 0,
+   "views": 14,
+   "likes": 1,
    "comments": 0,
-   "hours_live": 36.4,
-   "views_per_hour": 0.4,
+   "hours_live": 46.5,
+   "views_per_hour": 0.3,
    "source": "other"
   },
   {
@@ -167,11 +181,11 @@
    "published": "2026-12-21T17:30:04Z",
    "duration": "PT42S",
    "category_id": "28",
-   "views": 916,
-   "likes": 11,
+   "views": 921,
+   "likes": 12,
    "comments": 0,
-   "hours_live": 37.4,
-   "views_per_hour": 24.5,
+   "hours_live": 47.6,
+   "views_per_hour": 19.4,
    "source": "other"
   },
   {
@@ -181,11 +195,11 @@
    "published": "2026-12-21T14:30:08Z",
    "duration": "PT37S",
    "category_id": "28",
-   "views": 78,
-   "likes": 3,
+   "views": 79,
+   "likes": 4,
    "comments": 0,
-   "hours_live": 40.4,
-   "views_per_hour": 1.9,
+   "hours_live": 50.6,
+   "views_per_hour": 1.6,
    "source": "other"
   },
   {
@@ -195,11 +209,11 @@
    "published": "2026-12-21T02:00:38Z",
    "duration": "PT42S",
    "category_id": "28",
-   "views": 322,
-   "likes": 6,
+   "views": 321,
+   "likes": 7,
    "comments": 0,
-   "hours_live": 52.9,
-   "views_per_hour": 6.1,
+   "hours_live": 63.1,
+   "views_per_hour": 5.1,
    "source": "other"
   },
   {
@@ -209,11 +223,11 @@
    "published": "2026-12-21T00:00:09Z",
    "duration": "PT34S",
    "category_id": "28",
-   "views": 882,
-   "likes": 6,
+   "views": 883,
+   "likes": 7,
    "comments": 0,
-   "hours_live": 54.9,
-   "views_per_hour": 16.1,
+   "hours_live": 65.1,
+   "views_per_hour": 13.6,
    "source": "other"
   },
   {
@@ -223,11 +237,11 @@
    "published": "2026-12-20T21:29:20Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1039,
-   "likes": 14,
+   "views": 1044,
+   "likes": 15,
    "comments": 0,
-   "hours_live": 57.4,
-   "views_per_hour": 18.1,
+   "hours_live": 67.6,
+   "views_per_hour": 15.4,
    "source": "other"
   },
   {
@@ -237,11 +251,11 @@
    "published": "2026-12-20T19:06:52Z",
    "duration": "PT8M29S",
    "category_id": "28",
-   "views": 74,
-   "likes": 2,
+   "views": 75,
+   "likes": 3,
    "comments": 0,
-   "hours_live": 59.8,
-   "views_per_hour": 1.2,
+   "hours_live": 70.0,
+   "views_per_hour": 1.1,
    "source": "other"
   },
   {
@@ -252,10 +266,10 @@
    "duration": "PT38S",
    "category_id": "28",
    "views": 264,
-   "likes": 3,
+   "likes": 4,
    "comments": 0,
-   "hours_live": 64.4,
-   "views_per_hour": 4.1,
+   "hours_live": 74.6,
+   "views_per_hour": 3.5,
    "source": "other"
   },
   {
@@ -266,10 +280,10 @@
    "duration": "PT40S",
    "category_id": "28",
    "views": 390,
-   "likes": 3,
+   "likes": 4,
    "comments": 0,
-   "hours_live": 76.9,
-   "views_per_hour": 5.1,
+   "hours_live": 87.1,
+   "views_per_hour": 4.5,
    "source": "other"
   },
   {
@@ -280,10 +294,10 @@
    "duration": "PT44S",
    "category_id": "28",
    "views": 37,
-   "likes": 2,
+   "likes": 3,
    "comments": 0,
-   "hours_live": 78.9,
-   "views_per_hour": 0.5,
+   "hours_live": 89.1,
+   "views_per_hour": 0.4,
    "source": "other"
   },
   {
@@ -293,11 +307,11 @@
    "published": "2026-12-19T21:31:24Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1473,
-   "likes": 17,
+   "views": 1477,
+   "likes": 18,
    "comments": 0,
-   "hours_live": 81.4,
-   "views_per_hour": 18.1,
+   "hours_live": 91.5,
+   "views_per_hour": 16.1,
    "source": "other"
   },
   {
@@ -308,10 +322,10 @@
    "duration": "PT42S",
    "category_id": "28",
    "views": 453,
-   "likes": 7,
+   "likes": 8,
    "comments": 0,
-   "hours_live": 85.4,
-   "views_per_hour": 5.3,
+   "hours_live": 95.6,
+   "views_per_hour": 4.7,
    "source": "other"
   },
   {
@@ -321,11 +335,11 @@
    "published": "2026-12-19T14:30:07Z",
    "duration": "PT36S",
    "category_id": "28",
-   "views": 544,
-   "likes": 8,
+   "views": 545,
+   "likes": 9,
    "comments": 0,
-   "hours_live": 88.4,
-   "views_per_hour": 6.2,
+   "hours_live": 98.6,
+   "views_per_hour": 5.5,
    "source": "other"
   },
   {
@@ -336,10 +350,10 @@
    "duration": "PT56S",
    "category_id": "28",
    "views": 171,
-   "likes": 4,
+   "likes": 5,
    "comments": 0,
-   "hours_live": 100.9,
-   "views_per_hour": 1.7,
+   "hours_live": 111.1,
+   "views_per_hour": 1.5,
    "source": "other"
   },
   {
@@ -349,11 +363,11 @@
    "published": "2026-12-19T00:00:31Z",
    "duration": "PT45S",
    "category_id": "28",
-   "views": 309,
-   "likes": 6,
+   "views": 310,
+   "likes": 7,
    "comments": 0,
-   "hours_live": 102.9,
-   "views_per_hour": 3.0,
+   "hours_live": 113.1,
+   "views_per_hour": 2.7,
    "source": "other"
   },
   {
@@ -364,10 +378,10 @@
    "duration": "PT27S",
    "category_id": "28",
    "views": 1188,
-   "likes": 9,
+   "likes": 10,
    "comments": 1,
-   "hours_live": 105.3,
-   "views_per_hour": 11.3,
+   "hours_live": 115.5,
+   "views_per_hour": 10.3,
    "source": "other"
   },
   {
@@ -378,10 +392,10 @@
    "duration": "PT41S",
    "category_id": "28",
    "views": 1061,
-   "likes": 21,
+   "likes": 22,
    "comments": 0,
-   "hours_live": 109.4,
-   "views_per_hour": 9.7,
+   "hours_live": 119.6,
+   "views_per_hour": 8.9,
    "source": "other"
   },
   {
@@ -392,10 +406,10 @@
    "duration": "PT40S",
    "category_id": "28",
    "views": 114,
-   "likes": 3,
+   "likes": 4,
    "comments": 0,
-   "hours_live": 124.9,
-   "views_per_hour": 0.9,
+   "hours_live": 135.1,
+   "views_per_hour": 0.8,
    "source": "other"
   },
   {
@@ -406,24 +420,10 @@
    "duration": "PT37S",
    "category_id": "28",
    "views": 863,
-   "likes": 15,
+   "likes": 16,
    "comments": 0,
-   "hours_live": 126.9,
-   "views_per_hour": 6.8,
-   "source": "other"
-  },
-  {
-   "id": "CZtOa_B7OPo",
-   "url": "https://www.youtube.com/watch?v=CZtOa_B7OPo",
-   "title": "Can Trees Explode in the Cold? #shorts",
-   "published": "2026-12-17T21:35:49Z",
-   "duration": "PT29S",
-   "category_id": "28",
-   "views": 1302,
-   "likes": 21,
-   "comments": 0,
-   "hours_live": 129.3,
-   "views_per_hour": 10.1,
+   "hours_live": 137.1,
+   "views_per_hour": 6.3,
    "source": "other"
   }
  ]
