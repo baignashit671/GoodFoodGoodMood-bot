@@ -1,11 +1,53 @@
 {
- "updated": "2026-12-26T07:00Z",
+ "updated": "2026-12-26T16:03Z",
  "channel": {
-  "viewCount": 73736,
+  "viewCount": 74024,
   "subscriberCount": 45,
-  "videoCount": 78
+  "videoCount": 80
  },
  "videos": [
+  {
+   "id": "rSc98u4GDs4",
+   "url": "https://www.youtube.com/watch?v=rSc98u4GDs4",
+   "title": "What Happens If a Cassowary Kicks You? #shorts",
+   "published": "2026-12-26T16:00:23Z",
+   "duration": "PT49S",
+   "category_id": "28",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "hours_live": 1,
+   "views_per_hour": 0.0,
+   "source": "other"
+  },
+  {
+   "id": "yz9zor2j1_U",
+   "url": "https://www.youtube.com/watch?v=yz9zor2j1_U",
+   "title": "Why Do Christmas Lights Always Tangle? #shorts",
+   "published": "2026-12-26T14:54:37Z",
+   "duration": "P0D",
+   "category_id": "28",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "hours_live": 1.1,
+   "views_per_hour": 0.0,
+   "source": "other"
+  },
+  {
+   "id": "ULgFNyZZdqg",
+   "url": "https://www.youtube.com/watch?v=ULgFNyZZdqg",
+   "title": "What Happens If You Eat Snow? The Real Science #shorts",
+   "published": "2026-12-26T14:30:21Z",
+   "duration": "PT42S",
+   "category_id": "28",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "hours_live": 1.5,
+   "views_per_hour": 0.0,
+   "source": "other"
+  },
   {
    "id": "Gaphk-9xhe4",
    "url": "https://www.youtube.com/watch?v=Gaphk-9xhe4",
@@ -13,11 +55,11 @@
    "published": "2026-12-26T00:00:36Z",
    "duration": "PT40S",
    "category_id": "28",
-   "views": 15,
-   "likes": 0,
+   "views": 22,
+   "likes": 2,
    "comments": 0,
-   "hours_live": 7.0,
-   "views_per_hour": 2.1,
+   "hours_live": 16.0,
+   "views_per_hour": 1.4,
    "source": "other"
   },
   {
@@ -27,11 +69,11 @@
    "published": "2026-12-25T23:00:24Z",
    "duration": "PT48S",
    "category_id": "28",
-   "views": 33,
-   "likes": 0,
+   "views": 50,
+   "likes": 1,
    "comments": 0,
-   "hours_live": 8.0,
-   "views_per_hour": 4.1,
+   "hours_live": 17.0,
+   "views_per_hour": 2.9,
    "source": "other"
   },
   {
@@ -41,11 +83,11 @@
    "published": "2026-12-25T21:35:19Z",
    "duration": "PT29S",
    "category_id": "28",
-   "views": 1279,
-   "likes": 10,
+   "views": 1335,
+   "likes": 11,
    "comments": 0,
-   "hours_live": 9.4,
-   "views_per_hour": 135.8,
+   "hours_live": 18.5,
+   "views_per_hour": 72.3,
    "source": "other"
   },
   {
@@ -55,11 +97,11 @@
    "published": "2026-12-25T19:30:35Z",
    "duration": "PT44S",
    "category_id": "28",
-   "views": 4,
-   "likes": 0,
+   "views": 8,
+   "likes": 2,
    "comments": 0,
-   "hours_live": 11.5,
-   "views_per_hour": 0.3,
+   "hours_live": 20.5,
+   "views_per_hour": 0.4,
    "source": "other"
   },
   {
@@ -69,11 +111,11 @@
    "published": "2026-12-25T18:54:05Z",
    "duration": "PT8M23S",
    "category_id": "28",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 0,
-   "hours_live": 12.1,
-   "views_per_hour": 0.5,
+   "hours_live": 21.2,
+   "views_per_hour": 0.3,
    "source": "other"
   },
   {
@@ -83,11 +125,11 @@
    "published": "2026-12-25T17:30:19Z",
    "duration": "PT44S",
    "category_id": "28",
-   "views": 12,
+   "views": 35,
    "likes": 2,
    "comments": 0,
-   "hours_live": 13.5,
-   "views_per_hour": 0.9,
+   "hours_live": 22.6,
+   "views_per_hour": 1.6,
    "source": "other"
   },
   {
@@ -97,11 +139,11 @@
    "published": "2026-12-25T16:00:37Z",
    "duration": "PT39S",
    "category_id": "28",
-   "views": 172,
-   "likes": 3,
+   "views": 210,
+   "likes": 4,
    "comments": 1,
-   "hours_live": 15.0,
-   "views_per_hour": 11.5,
+   "hours_live": 24.0,
+   "views_per_hour": 8.7,
    "source": "other"
   },
   {
@@ -111,11 +153,11 @@
    "published": "2026-12-25T14:30:03Z",
    "duration": "PT33S",
    "category_id": "28",
-   "views": 83,
+   "views": 98,
    "likes": 3,
    "comments": 0,
-   "hours_live": 16.5,
-   "views_per_hour": 5.0,
+   "hours_live": 25.6,
+   "views_per_hour": 3.8,
    "source": "other"
   },
   {
@@ -125,11 +167,11 @@
    "published": "2026-12-24T23:00:10Z",
    "duration": "PT35S",
    "category_id": "28",
-   "views": 129,
+   "views": 145,
    "likes": 5,
    "comments": 0,
-   "hours_live": 32.0,
-   "views_per_hour": 4.0,
+   "hours_live": 41.1,
+   "views_per_hour": 3.5,
    "source": "other"
   },
   {
@@ -139,11 +181,11 @@
    "published": "2026-12-24T21:36:09Z",
    "duration": "PT31S",
    "category_id": "28",
-   "views": 1308,
+   "views": 1315,
    "likes": 25,
    "comments": 0,
-   "hours_live": 33.4,
-   "views_per_hour": 39.2,
+   "hours_live": 42.5,
+   "views_per_hour": 31.0,
    "source": "other"
   },
   {
@@ -153,11 +195,11 @@
    "published": "2026-12-24T20:22:56Z",
    "duration": "PT8M12S",
    "category_id": "28",
-   "views": 114,
+   "views": 127,
    "likes": 4,
    "comments": 0,
-   "hours_live": 34.6,
-   "views_per_hour": 3.3,
+   "hours_live": 43.7,
+   "views_per_hour": 2.9,
    "source": "other"
   },
   {
@@ -167,11 +209,11 @@
    "published": "2026-12-24T19:30:36Z",
    "duration": "PT45S",
    "category_id": "28",
-   "views": 66,
+   "views": 68,
    "likes": 3,
    "comments": 0,
-   "hours_live": 35.5,
-   "views_per_hour": 1.9,
+   "hours_live": 44.5,
+   "views_per_hour": 1.5,
    "source": "other"
   },
   {
@@ -181,11 +223,11 @@
    "published": "2026-12-24T17:30:31Z",
    "duration": "PT46S",
    "category_id": "28",
-   "views": 181,
+   "views": 187,
    "likes": 5,
    "comments": 0,
-   "hours_live": 37.5,
-   "views_per_hour": 4.8,
+   "hours_live": 46.5,
+   "views_per_hour": 4.0,
    "source": "other"
   },
   {
@@ -195,11 +237,11 @@
    "published": "2026-12-24T14:30:02Z",
    "duration": "PT47S",
    "category_id": "28",
-   "views": 27,
+   "views": 30,
    "likes": 3,
    "comments": 0,
-   "hours_live": 40.5,
-   "views_per_hour": 0.7,
+   "hours_live": 49.6,
+   "views_per_hour": 0.6,
    "source": "other"
   },
   {
@@ -209,11 +251,11 @@
    "published": "2026-12-24T00:00:33Z",
    "duration": "PT50S",
    "category_id": "28",
-   "views": 220,
+   "views": 221,
    "likes": 6,
    "comments": 0,
-   "hours_live": 55.0,
-   "views_per_hour": 4.0,
+   "hours_live": 64.0,
+   "views_per_hour": 3.5,
    "source": "other"
   },
   {
@@ -226,8 +268,8 @@
    "views": 121,
    "likes": 3,
    "comments": 0,
-   "hours_live": 56.0,
-   "views_per_hour": 2.2,
+   "hours_live": 65.1,
+   "views_per_hour": 1.9,
    "source": "other"
   },
   {
@@ -237,11 +279,11 @@
    "published": "2026-12-23T21:38:23Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 1015,
+   "views": 1022,
    "likes": 19,
    "comments": 0,
-   "hours_live": 57.4,
-   "views_per_hour": 17.7,
+   "hours_live": 66.4,
+   "views_per_hour": 15.4,
    "source": "other"
   },
   {
@@ -251,11 +293,11 @@
    "published": "2026-12-23T19:04:20Z",
    "duration": "PT8M9S",
    "category_id": "28",
-   "views": 60,
+   "views": 62,
    "likes": 3,
    "comments": 0,
-   "hours_live": 59.9,
-   "views_per_hour": 1.0,
+   "hours_live": 69.0,
+   "views_per_hour": 0.9,
    "source": "other"
   },
   {
@@ -268,8 +310,8 @@
    "views": 150,
    "likes": 4,
    "comments": 0,
-   "hours_live": 61.5,
-   "views_per_hour": 2.4,
+   "hours_live": 70.6,
+   "views_per_hour": 2.1,
    "source": "other"
   },
   {
@@ -279,11 +321,11 @@
    "published": "2026-12-23T14:30:25Z",
    "duration": "PT47S",
    "category_id": "28",
-   "views": 744,
+   "views": 747,
    "likes": 13,
    "comments": 0,
-   "hours_live": 64.5,
-   "views_per_hour": 11.5,
+   "hours_live": 73.5,
+   "views_per_hour": 10.2,
    "source": "other"
   },
   {
@@ -296,8 +338,8 @@
    "views": 607,
    "likes": 12,
    "comments": 0,
-   "hours_live": 79.0,
-   "views_per_hour": 7.7,
+   "hours_live": 88.1,
+   "views_per_hour": 6.9,
    "source": "other"
   },
   {
@@ -310,8 +352,8 @@
    "views": 1104,
    "likes": 8,
    "comments": 0,
-   "hours_live": 81.4,
-   "views_per_hour": 13.6,
+   "hours_live": 90.5,
+   "views_per_hour": 12.2,
    "source": "other"
   },
   {
@@ -321,11 +363,11 @@
    "published": "2026-12-22T18:56:49Z",
    "duration": "PT8M20S",
    "category_id": "28",
-   "views": 30,
+   "views": 31,
    "likes": 3,
    "comments": 0,
-   "hours_live": 84.1,
-   "views_per_hour": 0.4,
+   "hours_live": 93.1,
+   "views_per_hour": 0.3,
    "source": "other"
   },
   {
@@ -338,8 +380,8 @@
    "views": 41,
    "likes": 2,
    "comments": 0,
-   "hours_live": 85.5,
-   "views_per_hour": 0.5,
+   "hours_live": 94.6,
+   "views_per_hour": 0.4,
    "source": "other"
   },
   {
@@ -352,8 +394,8 @@
    "views": 392,
    "likes": 10,
    "comments": 0,
-   "hours_live": 88.5,
-   "views_per_hour": 4.4,
+   "hours_live": 97.6,
+   "views_per_hour": 4.0,
    "source": "other"
   },
   {
@@ -366,8 +408,8 @@
    "views": 300,
    "likes": 8,
    "comments": 0,
-   "hours_live": 101.0,
-   "views_per_hour": 3.0,
+   "hours_live": 110.1,
+   "views_per_hour": 2.7,
    "source": "other"
   },
   {
@@ -377,53 +419,11 @@
    "published": "2026-12-22T00:00:08Z",
    "duration": "PT37S",
    "category_id": "28",
-   "views": 597,
+   "views": 600,
    "likes": 14,
    "comments": 0,
-   "hours_live": 103.0,
-   "views_per_hour": 5.8,
-   "source": "other"
-  },
-  {
-   "id": "dKmeGFu7ptw",
-   "url": "https://www.youtube.com/watch?v=dKmeGFu7ptw",
-   "title": "What If You Drove a Car to the Moon? #shorts",
-   "published": "2026-12-21T21:30:00Z",
-   "duration": "PT29S",
-   "category_id": "28",
-   "views": 1368,
-   "likes": 20,
-   "comments": 0,
-   "hours_live": 105.5,
-   "views_per_hour": 13.0,
-   "source": "other"
-  },
-  {
-   "id": "uP1dYfOGc04",
-   "url": "https://www.youtube.com/watch?v=uP1dYfOGc04",
-   "title": "Why Do Lakes Look Like They Are Boiling In Winter? #shorts",
-   "published": "2026-12-21T19:30:15Z",
-   "duration": "PT47S",
-   "category_id": "28",
-   "views": 70,
-   "likes": 3,
-   "comments": 0,
-   "hours_live": 107.5,
-   "views_per_hour": 0.7,
-   "source": "other"
-  },
-  {
-   "id": "FO_ho4raExM",
-   "url": "https://www.youtube.com/watch?v=FO_ho4raExM",
-   "title": "Why Is the Moon Moving Away From Earth? Blame the Tides",
-   "published": "2026-12-21T18:32:58Z",
-   "duration": "PT8M18S",
-   "category_id": "28",
-   "views": 200,
-   "likes": 3,
-   "comments": 0,
-   "hours_live": 108.5,
-   "views_per_hour": 1.8,
+   "hours_live": 112.1,
+   "views_per_hour": 5.4,
    "source": "other"
   }
  ]
